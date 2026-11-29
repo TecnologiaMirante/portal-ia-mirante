@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-11-28T17:52:07.977Z",
+  "updatedAt": "2026-11-29T18:23:11.556Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "publishedAt": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
@@ -122,17 +133,6 @@
       "image": null,
       "source": "TechCrunch AI",
       "content": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "description": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "publishedAt": "Tue, 24 Nov 2026 18:30:42 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
       "lang": "en",
       "depts": []
     },
