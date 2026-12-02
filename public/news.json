@@ -1,7 +1,78 @@
 {
-  "updatedAt": "2026-11-30T22:59:41.150Z",
+  "updatedAt": "2026-12-02T07:22:43.004Z",
   "count": 40,
   "articles": [
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "publishedAt": "Tue, 01 Dec 2026 23:25:16 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "description": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "publishedAt": "Tue, 01 Dec 2026 21:21:29 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "lang": "en",
+      "depts": [
+        "Comercial",
+        "Jurídico"
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "publishedAt": "Tue, 01 Dec 2026 18:59:25 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "Anthropic encontra possível fraqueza em criptografia pós-quântica",
+      "description": "Pesquisa encontrou método teoricamente mais eficiente contra criptografias ML-KEM e ML-DSA, mas ainda não seria aplicável na vida real. Anthropic encontra possível fraqueza em criptografia pós-quântica",
+      "url": "https://tecnoblog.net/noticias/anthropic-encontra-possivel-fraqueza-em-criptografia-pos-quantica/",
+      "publishedAt": "Tue, 01 Dec 2026 18:49:50 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/04/capa_tbr-criptografia-quantica.png",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust",
+      "description": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "publishedAt": "Tue, 01 Dec 2026 17:45:00 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "India leads Soket s $27M round after VCs balked at its AI model ambitions",
+      "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "publishedAt": "Tue, 01 Dec 2026 08:30:00 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": [
+        "Comercial"
+      ]
+    },
     {
       "title": "Anthropic adia treinamento de próximo modelo de IA por segurança",
       "description": "Empresa postergou em pelo menos seis semanas o pré-treinamento de seu próximo modelo. Anthropic adia treinamento de próximo modelo de IA por segurança",
@@ -16,13 +87,13 @@
       ]
     },
     {
-      "title": "TV 4K LG QNED 65 cai 36% em até 12x com cupom na Cyber Moday",
-      "description": "Smart TV 4K LG QNED70 de 2026 com painel com Mini LED e assistente de IA recebe oferta em até 12x sem juros com cupom no AliExpress TV 4K LG QNED 65 cai 36% em até 12x com cupom na Cyber Moday",
+      "title": "TV 4K LG QNED 65 cai 34% em até 12x com cupom na Cyber Moday",
+      "description": "Smart TV 4K LG QNED70 de 2026 com painel com Mini LED e assistente de IA recebe oferta em até 12x sem juros com cupom no AliExpress TV 4K LG QNED 65 cai 34% em até 12x com cupom na Cyber Moday",
       "url": "https://tecnoblog.net/achados/tv-4k-lg-qned-65-cai-36-em-ate-12x-com-cupom-na-cyber-moday/",
       "publishedAt": "Mon, 30 Nov 2026 21:31:52 +0000",
       "image": "https://tecnoblog.net/files.tecnoblog.net/wp-content/uploads/2026/11/smart-tv-lg-qned70-de-2026-foto_-giovanni-santa-rosa_tecnoblog-1-1060x596.png",
       "source": "Tecnoblog",
-      "content": "BLACKAE8 36% OFF Ver preço Smart TV LG QNED70 65QNED70BSA R$ 3.210,00 R$ 4.999,00 36% OFF Prós Painel QNED traz cores precisas Mini LED fornece brilho superior IA integrada recomenda conteúdos Controle remoto serve como mouse Contras Taxa de atualização de 60 Hz Porta S/PDIF foi removida Cupom Parcelado BLACKAE8 36% OFF Ver preço Participe dos canais de ofertas do Achados do TB WhatsApp Telegram A smart TV LG QNED70BSA de 65 polegadas está saindo por apenas R$ 3.210 em até 12x sem juros com o cupom BLACKAE8 . A oferta faz parte da campanha de Cyber Monday do AliExpress, e representa um desconto de 36% frente ao valor oficial de R$ 4.999. E esta TV QNED da LG se destaca principalmente pelo custo-benefício. Histórico de Achados do Smart TV LG QNED70 65QNED70BSA Esta oferta é o menor preço que já encontramos para o Smart TV LG QNED70 65QNED70BSA. Nas outras 2 ofertas publicadas desde outubro de 2026, o melhor foi R$ 3.239,20 (Mercado Livre, 26/10/2026). Fonte Data Loja Preço Desconto Achados 30/11/2026 Cyber Monday Este achado AliExpress De R$ 4.999,00 por R$ 3.210,00 (menor preço) −36% Achados 16/11/2026 AliExpress De R$ 4.999,00 por R$ 3.399,00 −32% Achados 26/10/2026 Mercado Livre De R$ 4.999,00 por R$ 3.239,20 −35% Achados: oferta selecionada e publicada pela redação. LG QNED70 é destaque pelo custo-benefício em 2026 LG QNED70 (imagem: Divulgação/LG) Essa smart TV da LG foi escolhida como um dos televisores com melhor custo-benefício no ranking do Tecnoblog . A posição foi obtida por dois motivos principais: ser um lançamento deste ano e , portanto, estar atualizada com as últimas tecnologias, e contar com um painel QNED com Mini LED . O LG QNED une pontos quânticos com as nanopartículas do NanoCell a fim de aumentar os níveis de brilho do LCD do painel. E graças ao Mini LED, que é uma evolução presente nos modelos mais premium da linha, também entrega cores mais precisas, melhorando ainda mais a qualidade da imagem em reprodução na tela. Em relação aos recursos modernos disponíveis, a LG QNED70BSA de 2026 traz desde o básico, como upscalling de conteúdos legados para o 4K e suporte a HDR10 e HLG , até um assistente de imagem e som com inteligência artificial otimiza as configurações automaticamente conforme o conteúdo exibido. Smart TV LG QLED Mini LED QNED70BSA (imagem: Divulgação) Já o sistema LG ThinQ transforma a TV no centro de controle da sua casa inteligente. Compatível com Google Home e Apple Home, o televisor é capaz gerenciar lâmpadas e robôs aspiradores diretamente da tela, facilitando a rotina de quem busca praticidade no dia a dia. A presença do Google Cast e do Apple AirPlay integrados facilita o espelhamento de celulares Android ou iPhone na TV de 65 polegadas. Assim, você compartilha fotos, vídeos e apresentações na tela grande de forma instantânea, sem a necessidade de cabos ou adaptadores. Lembrando que a smart TV LG QNED70BSA de 65 polegadas está saindo por apenas R$ 3.210 em até 12x sem juros com o cupom BLACKAE8 , então aproveite a Cyber Mondey do AliExpress para economizar. O que é a Cyber Monday? A Cyber Monday é a segunda-feira que sucede a sexta da Black Friday a cada ano. Durante a Cyber Monday — e até da Cyber Week — produtos em oferta no varejo online (principalmente), em especial do mercado de eletrônicos, oferecem descontos próximos ou às vezes até melhores que os da Black. Fique de olho na seleção das melhores promoções do Achados para não perder essa oportunidade. Aviso de ética: ao clicar em um link de afiliado, o preço não muda para você e recebemos uma comissão. TV 4K LG QNED 65 cai 36% em até 12x com cupom na Cyber Moday",
+      "content": "BLACKAE8 34% OFF Ver preço Smart TV LG QNED70 65QNED70BSA R$ 3.310,00 R$ 4.999,00 34% OFF Prós Painel QNED traz cores precisas Mini LED fornece brilho superior IA integrada recomenda conteúdos Controle remoto serve como mouse Contras Taxa de atualização de 60 Hz Porta S/PDIF foi removida Cupom Parcelado BLACKAE8 34% OFF Ver preço Participe dos canais de ofertas do Achados do TB WhatsApp Telegram A smart TV LG QNED70BSA de 65 polegadas está saindo por apenas R$ 3.310 em até 12x sem juros com o cupom BLACKAE8 . A oferta faz parte da campanha de Cyber Monday do AliExpress, e representa um desconto de 34% frente ao valor oficial de R$ 4.999. E esta TV QNED da LG se destaca principalmente pelo custo-benefício. Histórico de Achados do Smart TV LG QNED70 65QNED70BSA O menor preço que já encontramos para o Smart TV LG QNED70 65QNED70BSA foi R$ 3.239,20 , no Mercado Livre, em 26/10/2026. Esta oferta está R$ 70,80 acima desse recorde. Fonte Data Loja Preço Desconto Achados 30/11/2026 Cyber Monday Este achado AliExpress De R$ 4.999,00 por R$ 3.310,00 −34% Achados 16/11/2026 AliExpress De R$ 4.999,00 por R$ 3.399,00 −32% Achados 26/10/2026 Mercado Livre De R$ 4.999,00 por R$ 3.239,20 (menor preço) −35% Achados: oferta selecionada e publicada pela redação. LG QNED70 é destaque pelo custo-benefício em 2026 LG QNED70 (imagem: Divulgação/LG) Essa smart TV da LG foi escolhida como um dos televisores com melhor custo-benefício no ranking do Tecnoblog . A posição foi obtida por dois motivos principais: ser um lançamento deste ano e , portanto, estar atualizada com as últimas tecnologias, e contar com um painel QNED com Mini LED . O LG QNED une pontos quânticos com as nanopartículas do NanoCell a fim de aumentar os níveis de brilho do LCD do painel. E graças ao Mini LED, que é uma evolução presente nos modelos mais premium da linha, também entrega cores mais precisas, melhorando ainda mais a qualidade da imagem em reprodução na tela. Em relação aos recursos modernos disponíveis, a LG QNED70BSA de 2026 traz desde o básico, como upscalling de conteúdos legados para o 4K e suporte a&nbsp; HDR10 e HLG , até um assistente de imagem e som com inteligência artificial otimiza as configurações automaticamente conforme o conteúdo exibido. Smart TV LG QLED Mini LED QNED70BSA (imagem: Divulgação) Já o sistema LG ThinQ transforma a TV no centro de controle da sua casa inteligente. Compatível com Google Home e Apple Home, o televisor é capaz gerenciar lâmpadas e robôs aspiradores diretamente da tela, facilitando a rotina de quem busca praticidade no dia a dia. A presença do Google Cast e do Apple AirPlay integrados facilita o espelhamento de celulares Android ou iPhone na TV de 65 polegadas. Assim, você compartilha fotos, vídeos e apresentações na tela grande de forma instantânea, sem a necessidade de cabos ou adaptadores. Lembrando que a smart TV LG QNED70BSA de 65 polegadas está saindo por apenas R$ 3.310 em até 12x sem juros com o cupom BLACKAE8 , então aproveite a Cyber Mondey do AliExpress para economizar. O que é a Cyber Monday? A Cyber Monday é a segunda-feira que sucede a sexta da Black Friday a cada ano. Durante a Cyber Monday — e até da Cyber Week — produtos em oferta no varejo online (principalmente), em especial do mercado de eletrônicos, oferecem descontos próximos ou às vezes até melhores que os da Black. Fique de olho na seleção das melhores promoções do Achados para não perder essa oportunidade. Aviso de ética: ao clicar em um link de afiliado, o preço não muda para você e recebemos uma comissão. TV 4K LG QNED 65 cai 34% em até 12x com cupom na Cyber Moday",
       "lang": "pt",
       "depts": [
         "Marketing",
@@ -75,19 +146,6 @@
       "depts": []
     },
     {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "description": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "publishedAt": "Mon, 30 Nov 2026 15:59:45 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": [
-        "Educação"
-      ]
-    },
-    {
       "title": "Robô-gato imita reflexo dos felinos para cair em pé",
       "description": "Batizado de Felis, robô reproduz o reflexo dos gatos durante quedas e consegue mudar a própria orientação no ar. Robô-gato imita reflexo dos felinos para cair em pé",
       "url": "https://tecnoblog.net/noticias/robo-gato-imita-reflexo-dos-felinos-para-cair-em-pe/",
@@ -112,75 +170,16 @@
       "depts": []
     },
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "publishedAt": "Sat, 28 Nov 2026 20:45:00 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "publishedAt": "Sat, 28 Nov 2026 17:46:47 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Sakana AI s CEO says its homegrown models are about more than Japan s national security",
-      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
       "title": "O que é MCP? Saiba para que serve o padrão de inteligência artificial",
       "description": "O protocolo MCP ajuda a automatizar tarefas em programações financeiras, gestão de nuvem e produtividade em tempo real O que é MCP? Saiba para que serve o padrão de inteligência artificial",
       "url": "https://tecnoblog.net/responde/o-que-e-mcp-saiba-para-que-serve-o-padrao-de-inteligencia-artificial/",
       "publishedAt": "Fri, 27 Nov 2026 20:39:16 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/11/mcp-00.png",
-      "source": "Tecnoblog",
-      "content": "Entenda como o protocolo MCP é importante para a IA (imagem: reprodução) O MCP (Model Context Protocol) é um protocolo aberto criado pela Anthropic para conectar assistentes e modelos de IA a arquivos, bancos de dados e APIs de forma padronizada. Em vez de criar integrações do zero para cada fonte, ele oferece uma linguagem comum para buscar contexto e executar ações em tempo real. Aplicar o MCP em inteligência artificial é essencial porque tira os modelos do isolamento e amplia a precisão das respostas com dados atualizados. Isso destrava automações úteis no dia a dia, permitindo que agentes consultem sistemas externos e operem ferramentas com mais confiabilidade. A seguir, o Tecnoblog te explica detalhadamente o que é o protocolo MCP e suas aplicações. Índice O que é MCP ou Model Context Protocol? Para que serve o MCP? O que é possível fazer com o MCP? Onde é possível usar o MCP? Exemplos de uso para o MCP? Qual é a diferença entre MCP e API? O que é MCP ou Model Context Protocol? O Model Context Protocol (MCP) é um protocolo aberto lançado pela Anthropic em novembro de 2024, atuando como uma camada universal de “plug-ins” para ferramentas de inteligência artificial . Ele elimina integrações individuais complexas ao conectar assistentes diretamente a arquivos, bancos de dados e APIs por meio de um padrão único. Para que serve o MCP? O MCP em inteligência artificial transforma assistentes virtuais em sistemas capazes de consultar dados externos e executar tarefas práticas em tempo real. Na prática, o protocolo permite que LLMs leiam arquivos, busquem documentos e acionem ferramentas externas, superando o limite do treinamento original do modelo. A grande vantagem dessa tecnologia é a interoperabilidade: basta criar uma única conexão padronizada para que diferentes plataformas de IA a utilizem. Isso elimina o retrabalho de programar conectores exclusivos e isolados para cada software ou banco de dados. O MCP atua como uma ponte entre diferentes serviços e inteligências artificiais (imagem: Reprodução/Descope) O que é possível fazer com o MCP? O uso de MPC em IA permite que assistentes consultem arquivos locais, bancos de dados e ferramentas de trabalho para executar tarefas práticas. O protocolo também possibilita encadear ações entre diferentes serviços e utilizar comandos prontos (prompts reutilizáveis) para acelerar rotinas operacionais. Contudo, o MPC funciona apenas como uma ponte padronizada, não sendo um modelo de inteligência artificial nem uma API universal. O alcance das ações depende exclusivamente dos recursos liberados pelo servidor conectado, das regras do aplicativo cliente e das permissões de segurança autorizadas pelo usuário. Onde é possível usar o MCP? O protocolo aberto MCP pode ser aplicado sempre que aplicações baseadas em LLMs precisam consultar dados externos ou operar ferramentas de terceiros. Diversas plataformas e gigantes da tecnologia já adotam o padrão em seus produtos: Assistentes de IA populares: plataformas como Anthropic, Claude e OpenAI ChatGPT atuam como clientes compatíveis, conectando-se diretamente a fontes de dados e fluxos de trabalho externos; Ambientes de programação: ferramentas como GitHub Copilot, Visual Studio Code, JetBrains IDEs, Xcode e Eclipse utilizam servidores MCP para automatizar tarefas no código e na linha de comando (CLI); Infraestrutura em nuvem: serviços da Microsoft e do Google Cloud, incluindo Apigee, Kubernetes Engine e Knowledge Catalog, integram o padrão para agentes gerenciarem rede e catálogos de dados; Gestão empresarial e e-commerce: plataformas como Zoho e BigCommerce permitem que assistentes consultem estoques, atualizem cadastros e emitam faturas de forma automatizada; Engenharia e plataformas corporativas: o protocolo também marca presença no software industrial Autodesk Fusion, para projetos CAD/CAM, e em sistemas avançados, como Harvey AI, AutoGen Studio e Agentverse. MCP conecta-se a diferentes serviços essenciais no dia a dia (imagem: Reprodução/Encore) Exemplos de uso para o MCP? Na prática, o MCP conecta servidores de serviços diretamente a assistentes ou agentes de IA compatíveis, permitindo executar tarefas de ponta a ponta. Essa ponte transforma conversas comuns em ações reais em diferentes rotinas: Busca e análise de dados: consulta arquivos locais, lê documentos e cruza informações de múltiplos bancos de dados para responder perguntas em linguagem natural; Desenvolvimento de software: assistentes inspecionam repositórios no GitHub, revisam alterações (pull requests), editam arquivos locais, convertem layouts em código e rastreiam falhas para abrir chamados já com sugestões de correção; Operações corporativas e financeiras: agentes consultam bancos de dados, sistemas ERP e plataformas de CRM para analisar vendas, gerar relatórios, emitir faturas, cobrar pagamentos atrasados e auditar contratos; Acionamento de utilitários: opera navegadores web, calculadoras, buscadores e ambientes de execução de código para resolver etapas intermediárias de uma tarefa; Organização pessoal e de equipes: conecta-se a agendas e blocos de notas, como Google Calendar e Notion, para marcar reuniões e centralizar informações; Atendimento ao cliente e eventos: robôs de suporte acessam históricos de pedidos para resolver dúvidas na hora, classificam chamados automaticamente e acompanham inscrição em eventos para gerar balanços finais; Gestão de conteúdo e design industrial : realiza publicações e edições em massa em plataformas de conteúdo (CMS), além de apoiar projetos de engenharia e manufatura (CAD/CAM); Nuvem e operações de TI: aplicações gerenciam recursos no Google Cloud e ambientes Kubernetes, organizam catálogos de dados, administram APIs (Apigee) e automatizam rotinas de entrega contínua (CI/CD); Comércio e produtividade diárias: usuários montam carrinhos de compra, geram links de pagamento, organizam pastas locais ou na nuvem e enviam resumos de notícias por SMS; Aplicações visuais no chat: servidores exibem interfaces HTML interativas (MCP Apps) na própria conversa, como painéis, formulários e mapas de calor, além de ferramentas para manipular PDFs, áudios e QR codes. Qual é a diferença entre MCP e API? O MCP é um protocolo que padroniza como aplicações de IA descobrem e acionam ferramentas, dados e prompts em tempo real. Nele, um servidor descreve os recursos disponíveis para que o modelo de IA escolha autonomamente qual usar, sem que o programador precise codificar cada interação previamente. A API (Application Programming Interface, ou Interface de Programação de Aplicativos) funciona como um contrato rígido que permite a um software solicitar dados ou ações por meio de rotas (endpoints), métodos e parâmetros específicos. Diferente do MPC, ela exige que o desenvolvedor escreva o código com antecedência para executar operações fixas e já previstas no sistema. O que é MCP? Saiba para que serve o padrão de inteligência artificial",
-      "lang": "pt",
-      "depts": [
-        "Financeiro",
-        "Gestão"
-      ]
-    },
-    {
-      "title": "ChatGPT quer assumir ligações e outras funções básicas no Android",
-      "description": "Código do app indica testes para fazer chamadas, ler e enviar SMS, controlar mídia e interpretar o que aparece na tela do celular. ChatGPT quer assumir ligações e outras funções básicas no Android",
-      "url": "https://tecnoblog.net/noticias/chatgpt-quer-assumir-ligacoes-e-outras-funcoes-basicas-no-android/",
-      "publishedAt": "Fri, 27 Nov 2026 19:36:27 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2025/08/openai-4_capa-edited.png",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/11/capa-tbr-mcp.jpg",
       "source": "Tecnoblog",
       "content": null,
       "lang": "pt",
       "depts": [
-        "Marketing"
-      ]
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn t a virtue",
-      "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "publishedAt": "Thu, 26 Nov 2026 16:00:00 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "lang": "en",
-      "depts": [
+        "Financeiro",
         "Gestão"
       ]
     },
