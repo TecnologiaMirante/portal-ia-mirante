@@ -1,7 +1,68 @@
 {
-  "updatedAt": "2026-12-03T12:08:25.338Z",
+  "updatedAt": "2026-12-04T18:31:33.396Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Para que serve o Muse da Meta? Saiba por que é diferente da Meta AI",
+      "description": "O Muse da Meta atua na automatização de rotinas online ao redigir e-mails, gerenciar reservas, acompanhar preços na web e outras atividades de múltiplas etapas Para que serve o Muse da Meta? Saiba por que é diferente da Meta AI",
+      "url": "https://tecnoblog.net/responde/para-que-serve-o-muse-da-meta-saiba-por-que-e-diferente-da-meta-ai/",
+      "publishedAt": "Thu, 03 Dec 2026 20:34:45 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/meta-muse-edited.jpg",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": [
+        "Gestão"
+      ]
+    },
+    {
+      "title": "LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
+      "description": "Levantamento classificou 40% das publicações como geradas por inteligência artificial. LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
+      "url": "https://tecnoblog.net/noticias/linkedin-quer-reduzir-ia-nos-posts-mas-dados-mostram-o-oposto/",
+      "publishedAt": "Thu, 03 Dec 2026 19:18:28 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2022/03/linkedin-capa-2.jpg",
+      "source": "Tecnoblog",
+      "content": "LinkedIn é rede com maior proporção de posts sintéticos, segundo levantamento (Imagem: Vitor Pádua / Tecnoblog) Resumo IA Quase 40% dos posts no LinkedIn são gerados por IA, segundo análise da GPTZero. O levantamento examinou mais de 10 milhões de posts e verificou que a proporção de conteúdo gerado por IA subiu de 30% em março para 42% em julho. O LinkedIn afirma ter reduzido em 40% as visualizações de posts classificados como AI slop (lixo de IA) desde abril. Gerado com IA e revisado pela redação Quatro em cada dez posts publicados no LinkedIn entre maio e outubro foram totalmente gerados por inteligência artificial, segundo uma nova análise da GPTZero, ferramenta de detecção de textos gerados por IA. Outros 5% apresentavam uma combinação de texto humano e produzido pr IA. O levantamento examinou mais de 10 milhões de posts vistos por usuários da extensão no período, segundo a Bloomberg . A proporção de posts gerados pela tecnologia subiu de cerca de 30% em março para 42% em julho, estabilizando-se depois disso. LinkedIn lidera entre as redes analisadas A análise envolveu também outras plataformas, como Facebook, X, Reddit e YouTube, mas a rede profissional apresentou a maior proporção de posts sintéticos . À agência, Alex Cui, cofundador e diretor de tecnologia da GPTZero , diz que o uso de IA parece ter se incorporado à dinâmica da rede. Na análise da empresa, o formato do LinkedIn favorece textos mais longos e polidos pelo apelo profissional, o que ajudaria a explicar a prevalência no uso de ferramentas generativas na plataforma. Não é a primeira vez que um estudo aponta essa alta quantidade de posts feitos por IA na plataforma. Em julho, um levantamento da ferramenta rival Pangram apontou que 41% das publicações com mais de 250 palavras seriam feitas por algum chatbot. Vale pontuar que nenhuma ferramenta de detecção de textos de IA pode confirmar se um texto é gerado ou não por IA — nem mesmo as marcas d água que têm sido aplicadas aos modelos mais populares. Rede tenta reduzir AI slop Botão Parece spam de IA aparece ao clicar nos três pontos acima do post (imagem: Tecnoblog) O LinkedIn, por sua vez, tenta controlar a publicação de conteúdos do tipo. A rede afirma que existe diferneça entre usar IA como apoio e gerar conteúdo em massa sem nenhuma contribuição relevante . É a mesma distinção feita por outras redes, como o X e o Instagram . Desde abril, a companhia diz ter reduzido em cerca de 40% as visualizações de posts classificados internamente como AI slop (ou lixo de IA). Em julho, também adicionou uma opção para denúncias em publicações que parece spam de IA . A proporção de conteúdo detectado teria deixado de crescer após isso, segundo a GPTZero, mas também não caiu. Parte do problema também estava nos comentários. No mês passado, o LinkedIn lançou uma ferramenta que, segundo a empresa, reduziu em mais de 20% as visualizações de comentários considerados lixos de IA. LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
+      "lang": "pt",
+      "depts": [
+        "Marketing"
+      ]
+    },
+    {
+      "title": "Instagram vai esconder conteúdo de IA não sinalizado",
+      "description": "Fotos e vídeos gerados com inteligência artificial não serão mais recomendados. Medida também vale para Facebook. Instagram vai esconder conteúdo de IA não sinalizado",
+      "url": "https://tecnoblog.net/noticias/instagram-vai-esconder-conteudo-de-ia-nao-sinalizado/",
+      "publishedAt": "Thu, 03 Dec 2026 12:55:04 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2024/06/capa-whats-face-insta_tb.png",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": [
+        "Marketing"
+      ]
+    },
+    {
+      "title": "Meta peita ChatGPT e libera agente 24 7 de graça no Brasil",
+      "description": "Ferramenta Muse tem apps para Android, iPhone e Mac, além de estar disponível no WhatsApp. Meta peita ChatGPT e libera agente 24 7 de graça no Brasil",
+      "url": "https://tecnoblog.net/noticias/meta-peita-chatgpt-e-libera-agente-24x7-de-graca-no-brasil/",
+      "publishedAt": "Thu, 03 Dec 2026 12:10:00 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/meta-muse-portugues-3-edited.jpg",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "GPT surpreende pesquisadores e resolve em horas desafio criado em meses",
+      "description": "Teste do instituto britânico de segurança de IA foi superado por uma versão preliminar do modelo por cerca de US$ 50 em tokens. GPT surpreende pesquisadores e resolve em horas desafio criado em meses",
+      "url": "https://tecnoblog.net/noticias/gpt-surpreende-pesquisadores-e-resolve-em-horas-desafio-criado-em-meses/",
+      "publishedAt": "Thu, 03 Dec 2026 12:06:18 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2024/11/capa-crime-cibernetico.png",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
     {
       "title": "EUA descartam risco à criptografia pós-quântica",
       "description": "Governo diz que descoberta da Anthropic não ameaça sistemas atuais. EUA descartam risco à criptografia pós-quântica",
@@ -50,17 +111,6 @@
       "depts": []
     },
     {
-      "title": "OpenAI libera agente 24 7 para mais usuários",
-      "description": "Ferramenta chega aos assinantes do plano Plus. Novidade está disponível no Brasil. OpenAI libera agente 24 7 para mais usuários",
-      "url": "https://tecnoblog.net/noticias/openai-libera-agente-24x7-para-mais-usuarios/",
-      "publishedAt": "Wed, 02 Dec 2026 14:30:00 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-chatgpt-dots-1.jpg",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": []
-    },
-    {
       "title": "AWS is making Anthropic Claude available on-premises for the first time",
       "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
@@ -70,103 +120,6 @@
       "content": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
       "lang": "en",
       "depts": [
-        "Financeiro",
-        "Comercial"
-      ]
-    },
-    {
-      "title": "Sequoia, Index, and Bessemer back Ora s $75M bet to make the web ready for AI agents",
-      "description": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "publishedAt": "Wed, 02 Dec 2026 13:00:00 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "publishedAt": "Tue, 01 Dec 2026 23:25:16 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "description": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "publishedAt": "Tue, 01 Dec 2026 21:21:29 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "lang": "en",
-      "depts": [
-        "Comercial",
-        "Jurídico"
-      ]
-    },
-    {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "publishedAt": "Tue, 01 Dec 2026 18:59:25 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Anthropic encontra possível fraqueza em criptografia pós-quântica",
-      "description": "Pesquisa encontrou método teoricamente mais eficiente contra criptografias ML-KEM e ML-DSA, mas ainda não seria aplicável na vida real. Anthropic encontra possível fraqueza em criptografia pós-quântica",
-      "url": "https://tecnoblog.net/noticias/anthropic-encontra-possivel-fraqueza-em-criptografia-pos-quantica/",
-      "publishedAt": "Tue, 01 Dec 2026 18:49:50 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/04/capa_tbr-criptografia-quantica.png",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": []
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust",
-      "description": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "publishedAt": "Tue, 01 Dec 2026 17:45:00 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Anthropic adia treinamento de próximo modelo de IA por segurança",
-      "description": "Empresa postergou em pelo menos seis semanas o pré-treinamento de seu próximo modelo. Anthropic adia treinamento de próximo modelo de IA por segurança",
-      "url": "https://tecnoblog.net/noticias/anthropic-adia-treinamento-de-proximo-modelo-de-ia-por-seguranca/",
-      "publishedAt": "Mon, 30 Nov 2026 21:38:51 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-2.jpg",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": [
-        "Educação"
-      ]
-    },
-    {
-      "title": "TV 4K LG QNED 65 cai 34% em até 12x com cupom na Cyber Moday",
-      "description": "Smart TV 4K LG QNED70 de 2026 com painel com Mini LED e assistente de IA recebe oferta em até 12x sem juros com cupom no AliExpress TV 4K LG QNED 65 cai 34% em até 12x com cupom na Cyber Moday",
-      "url": "https://tecnoblog.net/achados/tv-4k-lg-qned-65-cai-36-em-ate-12x-com-cupom-na-cyber-moday/",
-      "publishedAt": "Mon, 30 Nov 2026 21:31:52 +0000",
-      "image": "https://tecnoblog.net/files.tecnoblog.net/wp-content/uploads/2026/11/smart-tv-lg-qned70-de-2026-foto_-giovanni-santa-rosa_tecnoblog-1-1060x596.png",
-      "source": "Tecnoblog",
-      "content": "BLACKAE8 34% OFF Ver preço Smart TV LG QNED70 65QNED70BSA R$ 3.310,00 R$ 4.999,00 34% OFF Prós Painel QNED traz cores precisas Mini LED fornece brilho superior IA integrada recomenda conteúdos Controle remoto serve como mouse Contras Taxa de atualização de 60 Hz Porta S/PDIF foi removida Cupom Parcelado BLACKAE8 34% OFF Ver preço Participe dos canais de ofertas do Achados do TB WhatsApp Telegram A smart TV LG QNED70BSA de 65 polegadas está saindo por apenas R$ 3.314 em até 12x sem juros com o cupom BLACKAE8 . A oferta faz parte da campanha de Cyber Monday do AliExpress, e representa um desconto de 34% frente ao valor oficial de R$ 4.999. E esta TV QNED da LG se destaca principalmente pelo custo-benefício. Histórico de Achados do Smart TV LG QNED70 65QNED70BSA O menor preço que já encontramos para o Smart TV LG QNED70 65QNED70BSA foi R$ 3.239,20 , no Mercado Livre, em 26/10/2026. Esta oferta está R$ 70,80 acima desse recorde. Fonte Data Loja Preço Desconto Achados 30/11/2026 Cyber Monday Este achado AliExpress De R$ 4.999,00 por R$ 3.310,00 −34% Achados 16/11/2026 AliExpress De R$ 4.999,00 por R$ 3.399,00 −32% Achados 26/10/2026 Mercado Livre De R$ 4.999,00 por R$ 3.239,20 (menor preço) −35% Achados: oferta selecionada e publicada pela redação. LG QNED70 é destaque pelo custo-benefício em 2026 LG QNED70 (imagem: Divulgação/LG) Essa smart TV da LG foi escolhida como um dos televisores com melhor custo-benefício no ranking do Tecnoblog . A posição foi obtida por dois motivos principais: ser um lançamento deste ano e , portanto, estar atualizada com as últimas tecnologias, e contar com um painel QNED com Mini LED . O LG QNED une pontos quânticos com as nanopartículas do NanoCell a fim de aumentar os níveis de brilho do LCD do painel. E graças ao Mini LED, que é uma evolução presente nos modelos mais premium da linha, também entrega cores mais precisas, melhorando ainda mais a qualidade da imagem em reprodução na tela. Em relação aos recursos modernos disponíveis, a LG QNED70BSA de 2026 traz desde o básico, como upscalling de conteúdos legados para o 4K e suporte a&nbsp; HDR10 e HLG , até um assistente de imagem e som com inteligência artificial otimiza as configurações automaticamente conforme o conteúdo exibido. Smart TV LG QLED Mini LED QNED70BSA (imagem: Divulgação) Já o sistema LG ThinQ transforma a TV no centro de controle da sua casa inteligente. Compatível com Google Home e Apple Home, o televisor é capaz gerenciar lâmpadas e robôs aspiradores diretamente da tela, facilitando a rotina de quem busca praticidade no dia a dia. A presença do Google Cast e do Apple AirPlay integrados facilita o espelhamento de celulares Android ou iPhone na TV de 65 polegadas. Assim, você compartilha fotos, vídeos e apresentações na tela grande de forma instantânea, sem a necessidade de cabos ou adaptadores. Lembrando que a smart TV LG QNED70BSA de 65 polegadas está saindo por apenas R$ 3.314 em até 12x sem juros com o cupom BLACKAE8 , então aproveite a Cyber Mondey do AliExpress para economizar. O que é a Cyber Monday? A Cyber Monday é a segunda-feira que sucede a sexta da Black Friday a cada ano. Durante a Cyber Monday — e até da Cyber Week — produtos em oferta no varejo online (principalmente), em especial do mercado de eletrônicos, oferecem descontos próximos ou às vezes até melhores que os da Black. Fique de olho na seleção das melhores promoções do Achados para não perder essa oportunidade. Aviso de ética: ao clicar em um link de afiliado, o preço não muda para você e recebemos uma comissão. TV 4K LG QNED 65 cai 34% em até 12x com cupom na Cyber Moday",
-      "lang": "pt",
-      "depts": [
-        "Marketing",
         "Financeiro",
         "Comercial"
       ]
@@ -540,6 +493,59 @@
       "lang": "pt",
       "depts": [
         "Comercial"
+      ]
+    },
+    {
+      "title": "Virginia Fonseca tem “clone de IA” para conversar com fãs por até R$ 89",
+      "description": "A plataforma Versio funciona como um chatbot de IA na qual é possível conversar com versões inspiradas em especialistas e celebridades, como a influenciadora Virginia Fonseca . O serviço cobra até R$ 89 por mês para liberar conversas com os clones de IA inspirados em pessoas famosas, mas há uma vers",
+      "url": "https://canaltech.com.br/inteligencia-artificial/virginia-fonseca-tem-clone-de-ia-para-conversar-com-fas-por-ate-r-89/",
+      "publishedAt": "Thu, 02 Jul 2026 18:00:00 -0300",
+      "image": "https://t.ctcdn.com.br/k8MEe2l3PH5iKwUNiwyAeaBzMwA=/700x394/smart/i1139979.png",
+      "source": "Canaltech IA",
+      "content": "A plataforma Versio funciona como um chatbot de IA na qual é possível conversar com versões inspiradas em especialistas e celebridades, como a influenciadora Virginia Fonseca . O serviço cobra até R$ 89 por mês para liberar conversas com os clones de IA inspirados em pessoas famosas, mas há uma versão gratuita “escondida” . A ferramenta foi divulgada pela influenciadora nesta quarta-feira (1º) em post no Instagram. No caso, Fonseca simula uma situação em que uam seguidora pede sugestões de como se vestir para um jantar. De acordo com o site oficial, a Versio se difere de outros chatbots por ter sido treinada diretamente pelos especialistas mencionados . Algumas das personalidades disponíveis são o empresário e fisiculturista Renato Cariani, o empresário Carlos Wizard e a economista Nathalia Arcuri. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - O app funciona como um chatbot convencional e permite enviar arquivos nas conversas ao assinar os planos mais caros. Ver essa foto no Instagram Um post compartilhado por Virginia (@virginia) Versão gratuita fica escondida Um detalhe sobre o Versio chamou a atenção: o site oficial (inserido no perfil da marca vinculado ao post de Virgínia) exige uma assinatura paga para usar a plataforma, mas é possível usar uma versão gratuita por outro caminho . Os planos pagos partem de R$ 29 por mês a R$ 89 por mês. A página com os Termos de Uso não carrega no site oficial, mas pode ser acessada ao iniciar um pagamento. Lá, a empresa informa que existe uma versão gratuita com versões limitadas e tem um link para o serviç o, também disponível em aplicativo para Android e iOS (as versões não são divulgadas no site principal , vinculado ao perfil da marca no post de Virginia). O CT testou a IA que conversa como a influenciadora, mas há um limite diário de conversas na versão gratuita. Os planos pagos aumentam as taxas de uso diárias e permitem env",
+      "lang": "pt",
+      "depts": [
+        "Marketing",
+        "Comercial"
+      ]
+    },
+    {
+      "title": "Por que o próximo ciclo computacional precisa ser construído para todos",
+      "description": "Nos últimos três anos, a capacidade computacional global dedicada à inteligência artificial cresceu aproximadamente 100 vezes . É uma das revoluções tecnológicas mais impactantes das últimas décadas. A IA já chegou indiscutivelmente. Mas a questão que surge agora é: ela está acessível a todos? De um",
+      "url": "https://canaltech.com.br/colunas/por-que-o-proximo-ciclo-computacional-precisa-ser-construido-para-todos/",
+      "publishedAt": "Thu, 02 Jul 2026 10:43:03 -0300",
+      "image": "https://t.ctcdn.com.br/nZ6sNq7PsgAB4H-oy5G3Tk3upoA=/700x394/smart/i1003705.png",
+      "source": "Canaltech IA",
+      "content": "Nos últimos três anos, a capacidade computacional global dedicada à inteligência artificial cresceu aproximadamente 100 vezes . É uma das revoluções tecnológicas mais impactantes das últimas décadas. A IA já chegou indiscutivelmente. Mas a questão que surge agora é: ela está acessível a todos? De um lado, temos modelos cada vez mais capazes, infraestruturas de bilhões de dólares, parcerias entre algumas das maiores empresas do planeta. De outro, desenvolvedores independentes, pesquisadores em países emergentes, startups sem acesso a crédito cloud e laboratórios universitários com acesso limitado. O próximo ciclo computacional pode encontrar caminhos para solucionar essa assimetria. O problema não é só hardware Quando falamos em democratizar a IA, GPUs e custos de treinamento são pontos importantes, mas há um gargalo além do hardware: a dependência de ecossistemas fechados que prendem desenvolvedores a plataformas específicas e concentram o poder de inovação nas mãos de poucos. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - A analogia com o software é útil aqui. O movimento open source levou décadas para amadurecer, mas hoje a infraestrutura que sustenta a internet é majoritariamente aberta . Isso porque a inovação aberta com frequência se mostrou altamente resiliente e amplamente adotada em comparação com alternativas proprietárias. A IA está no começo do mesmo caminho. Plataformas abertas saltaram de nichos experimentais para infraestrutura de produção em escala global. Um pesquisador no Brasil, na Índia ou na Nigéria pode acessar hoje muitas das mesmas ferramentas utilizadas por grandes centros de tecnologia — desde que disponha de recursos de hardware adequados . A IA que mora no seu dispositivo Outra transformação relevante: a migração da IA da nuvem para o dispositivo. Processadores modernos com NPUs integradas permitem rodar inteligência artificial localmente , sem",
+      "lang": "pt",
+      "depts": [
+        "Financeiro",
+        "Comercial",
+        "Educação"
+      ]
+    },
+    {
+      "title": "Fable e Mythos 5: governo Trump libera IAs mais perigosas da Anthropic",
+      "description": "O Departamento de Comércio dos Estados Unidos retirou nesta terça-feira (30) as restrições de exportação que pesavam sobre o Mythos 5 e o Fable 5 , os modelos de inteligência artificial mais avançados da Anthropic, dona do Claude. A liberação foi confirmada pela própria empresa e ocorre quase três s",
+      "url": "https://canaltech.com.br/inteligencia-artificial/fable-e-mythos-5-governo-trump-libera-ias-mais-perigosas-da-anthropic/",
+      "publishedAt": "Wed, 01 Jul 2026 12:00:00 -0300",
+      "image": "https://t.ctcdn.com.br/Am6VaUx8jmQtCNJCxA_znmbrltc=/700x394/smart/i1107289.png",
+      "source": "Canaltech IA",
+      "content": "O Departamento de Comércio dos Estados Unidos retirou nesta terça-feira (30) as restrições de exportação que pesavam sobre o Mythos 5 e o Fable 5 , os modelos de inteligência artificial mais avançados da Anthropic, dona do Claude. A liberação foi confirmada pela própria empresa e ocorre quase três semanas depois de o governo ter suspendido o acesso aos dois sistemas por risco à segurança nacional. Segundo a Reuters, o acesso ao Fable 5 será restaurado a partir desta quarta-feira (1º) , ficando disponível ao público em geral. Já o Mythos 5, direcionado à detecção de vulnerabilidades de cibersegurança, será liberado para um grupo maior de parceiros domésticos e internacionais do programa Glasswing, da Anthropic. Como começou a restrição Em 12 de junho, o governo americano incluiu os dois modelos em sua lista de tecnologias sob controle de exportação , impedindo o acesso de estrangeiros sem aprovação especial . Como a Anthropic não tinha como verificar a nacionalidade dos usuários em tempo real, a companhia optou por suspender o Fable 5 e o Mythos 5 para todo mundo. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - A decisão, segundo a Reuters, partiu de uma denúncia de pesquisadores da Amazon , que encontraram uma forma de contornar as proteções do Fable 5. Com essa brecha, o modelo passou a identificar falhas de software e, em um dos casos registrados, chegou a gerar código demonstrando como explorar uma vulnerabilidade. No último domingo (28), o governo abriu uma primeira exceção , permitindo o uso do Mythos 5 por organizações selecionadas e por funcionários da própria Anthropic, incluindo estrangeiros vinculados a esses grupos. O Fable 5 seguia fora do ar até esta terça. O Claude é, atualmente, a terceira IA mais utilizada no mundo (Imagem: Marcelo Fischer/Canaltech) Por que são modelos tão perigosos O Mythos 5 concentra as capacidades que mais preocupam o governo american",
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "Português é o 3º idioma mais usado no ChatGPT",
+      "description": "O português é agora o terceiro idioma mais usado no ChatGPT , segundo dados da OpenAI divulgados no relatório OpenAI Signals. Ele fica atrás apenas do inglês e do espanhol. O levantamento também mostra que, pela primeira vez, mais da metade dos usuários ativos usa o ChatGPT principalmente em idiomas",
+      "url": "https://canaltech.com.br/inteligencia-artificial/portugues-e-o-3o-idioma-mais-usado-no-chatgpt/",
+      "publishedAt": "Wed, 01 Jul 2026 09:27:36 -0300",
+      "image": "https://t.ctcdn.com.br/elWRGd7DozFcUzbnLeKmr45Ecyw=/700x394/smart/i1137007.png",
+      "source": "Canaltech IA",
+      "content": "O português é agora o terceiro idioma mais usado no ChatGPT , segundo dados da OpenAI divulgados no relatório OpenAI Signals. Ele fica atrás apenas do inglês e do espanhol. O levantamento também mostra que, pela primeira vez, mais da metade dos usuários ativos usa o ChatGPT principalmente em idiomas diferentes do inglês. Em quarto, quinto e sexto lugar aparecem, respectivamente, o francês, o indonésio e o árabe. A análise mede as interações de usuários nos planos individuais do ChatGPT , incluindo as assinaturas Free (gratuito), Go, Plus e Pro. Além disso, os idiomas uzbeque, cazaque e birmanês foram os que mais cresceram em participação desde julho de 2023. O relatório também mostra que usuários mais antigos usam o ChatGPT com mais frequência. Após seis meses na plataforma, eles enviam, em média, 50% mais mensagens por dia e realizam o dobro de tarefas diferentes em relação ao início do uso. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - Português é o terceiro idioma mais usado no ChatGPT. (Imagem: Divulgação/OpenAI) Adoção do ChatGPT cresceu em todas as regiões O relatório também mostra que o uso do ChatGPT cresceu em todos os continentes desde julho de 2023, deixando a base de usuários mais global e diversa. O crescimento foi mais rápido na África, seguida pela Ásia, América do Sul, Europa, América do Norte e Oceania. Segundo a OpenAI, o crescimento foi mais rápido em países com menor Índice de Desenvolvimento Humano (IDH) , que registraram o maior aumento no número de usuários ativos por semana. O levantamento também aponta mudanças no perfil dos usuários. Pessoas com nomes tipicamente femininos representam a maior parte do uso global do ChatGPT. O Brasil, Colômbia, Polônia e Namíbia estão entre os países onde esse grupo supera os usuários com nomes tipicamente masculinos. Já Paquistão, Bangladesh, Angola, República Democrática do Congo e Mali têm a maior presença de",
+      "lang": "pt",
+      "depts": [
+        "Gestão"
       ]
     }
   ]
