@@ -1,7 +1,42 @@
 {
-  "updatedAt": "2026-12-06T18:22:26.719Z",
+  "updatedAt": "2026-12-07T23:27:17.614Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Nvidia s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "publishedAt": "Mon, 07 Dec 2026 21:23:35 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "Presente de Natal: Echo Show 5 tem oferta em até 12x na Amazon",
+      "description": "Amazon Echo Show 5 tem suporte da Alexa e tela de 5,5\"; dispositivo de casa inteligente recebe desconto de 10% no prazo e chega a tempo de presentear no Natal Presente de Natal: Echo Show 5 tem oferta em até 12x na Amazon",
+      "url": "https://tecnoblog.net/achados/presente-de-natal-echo-show-5-tem-oferta-em-ate-12x-na-amazon/",
+      "publishedAt": "Mon, 07 Dec 2026 17:19:47 +0000",
+      "image": "https://tecnoblog.net/tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/amz.png",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "publishedAt": "Mon, 07 Dec 2026 15:47:33 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "lang": "en",
+      "depts": [
+        "Jurídico"
+      ]
+    },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
@@ -62,52 +97,6 @@
       "depts": [
         "Marketing"
       ]
-    },
-    {
-      "title": "Instagram vai esconder conteúdo de IA não sinalizado",
-      "description": "Fotos e vídeos gerados com inteligência artificial não serão mais recomendados. Medida também vale para Facebook. Instagram vai esconder conteúdo de IA não sinalizado",
-      "url": "https://tecnoblog.net/noticias/instagram-vai-esconder-conteudo-de-ia-nao-sinalizado/",
-      "publishedAt": "Thu, 03 Dec 2026 12:55:04 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2024/06/capa-whats-face-insta_tb.png",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": [
-        "Marketing"
-      ]
-    },
-    {
-      "title": "Meta peita ChatGPT e libera agente 24 7 de graça no Brasil",
-      "description": "Ferramenta Muse tem apps para Android, iPhone e Mac, além de estar disponível no WhatsApp. Meta peita ChatGPT e libera agente 24 7 de graça no Brasil",
-      "url": "https://tecnoblog.net/noticias/meta-peita-chatgpt-e-libera-agente-24x7-de-graca-no-brasil/",
-      "publishedAt": "Thu, 03 Dec 2026 12:10:00 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/meta-muse-portugues-3-edited.jpg",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": []
-    },
-    {
-      "title": "GPT surpreende pesquisadores e resolve em horas desafio criado em meses",
-      "description": "Teste do instituto britânico de segurança de IA foi superado por uma versão preliminar do modelo por cerca de US$ 50 em tokens. GPT surpreende pesquisadores e resolve em horas desafio criado em meses",
-      "url": "https://tecnoblog.net/noticias/gpt-surpreende-pesquisadores-e-resolve-em-horas-desafio-criado-em-meses/",
-      "publishedAt": "Thu, 03 Dec 2026 12:06:18 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2024/11/capa-crime-cibernetico.png",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": []
-    },
-    {
-      "title": "EUA descartam risco à criptografia pós-quântica",
-      "description": "Governo diz que descoberta da Anthropic não ameaça sistemas atuais. EUA descartam risco à criptografia pós-quântica",
-      "url": "https://tecnoblog.net/noticias/eua-descartam-risco-a-criptografia-pos-quantica-apos-descoberta-da-anthropic/",
-      "publishedAt": "Thu, 03 Dec 2026 10:02:59 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/04/criptografia-quantica-cloudflare.png",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": []
     },
     {
       "title": "8 prompts para conversar com voz no ChatGPT",
@@ -548,6 +537,17 @@
         "Saúde",
         "Educação"
       ]
+    },
+    {
+      "title": "Caso do ChatGPT: o que a IA faz quando alguém relata um crime a ela",
+      "description": "Um agricultor de 36 anos foi preso em São Gabriel da Palha, no Espírito Santo, no dia 19 de junho, suspeito de planejar a morte do próprio filho, de 8 anos, para deixar de pagar pensão alimentícia. O plano foi identificado pela OpenAI, criadora do ChatGPT, a partir de mensagens trocadas pelo suspeit",
+      "url": "https://canaltech.com.br/inteligencia-artificial/caso-do-chatgpt-o-que-a-ia-faz-quando-alguem-relata-um-crime-a-ela/",
+      "publishedAt": "Wed, 01 Jul 2026 07:00:00 -0300",
+      "image": "https://t.ctcdn.com.br/Q9uqQatidyu4GTZGOKTDp0XrwdA=/700x394/smart/i1138899.png",
+      "source": "Canaltech IA",
+      "content": "Um agricultor de 36 anos foi preso em São Gabriel da Palha, no Espírito Santo, no dia 19 de junho, suspeito de planejar a morte do próprio filho, de 8 anos, para deixar de pagar pensão alimentícia. O plano foi identificado pela OpenAI, criadora do ChatGPT, a partir de mensagens trocadas pelo suspeito com a ferramenta , e repassado ao FBI — Polícia Federal dos Estados Unidos —, que acionou o Ministério da Justiça e a Polícia Civil capixaba. 🎧Ouça o Podcast Canaltech no Spotify 🎧Ouça o Podcast Canaltech na Deezer 🎧Ouça o Podcast Canaltech no Apple Podcasts O caso ganhou repercussão nacional e reacendeu uma dúvida recorrente sobre o papel da inteligência artificial: até que ponto um chatbot decide, denuncia ou apenas devolve ao usuário aquilo que ele já trazia consigo. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - \"Eu não acredito que a IA tenha feito denúncia, mas o fato é que a IA não tem valor moral. Ela vai te sugerir que você tome uma ação A, B ou C\", afirma Igor Baliberdin, designer estratégico, fundador da consultoria LOOOP e com mais de 20 anos de experiência na interseção entre design, negócios e tecnologia. O especialista afirma que ferramentas como ChatGPT, Gemini e Claude trabalham com análise probabilística . Ou seja, organizam cenários a partir do que o usuário relata, sem assumir a decisão final. O risco, segundo ele, está em transformar esse organizador de raciocínio em substituto de uma conversa com outra pessoa. Vieses herdados e responsabilidade dividida Baliberdin lembra que cada modelo de IA carrega o ponto de vista de quem o desenvolveu . \"Elas não são só seres que surgem do nada. Elas surgem a partir de um ponto de vista de humanidade, de sociedade\", diz. Essa diferença de comportamento entre ferramentas, segundo ele, também aparece em testes recentes que colocam agentes de diferentes IAs para interagir em ambientes simulados. Sobre quem responde ",
+      "lang": "pt",
+      "depts": []
     }
   ]
 }
