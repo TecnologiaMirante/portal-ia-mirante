@@ -1,7 +1,104 @@
 {
-  "updatedAt": "2026-12-07T23:27:17.614Z",
+  "updatedAt": "2026-12-08T21:38:41.818Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "publishedAt": "Tue, 08 Dec 2026 19:45:07 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
+      "description": "Novo modelo do Gemini identifica elementos individualmente e permite alterações em uma imagem sem impactar o restante da cena. Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
+      "url": "https://tecnoblog.net/noticias/google-lanca-nano-banana-3-que-agora-permite-editar-objetos-separadamente/",
+      "publishedAt": "Tue, 08 Dec 2026 18:31:18 +0000",
+      "image": "https://www.youtube.com/embed/Np09kWcQXzU",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "description": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "publishedAt": "Tue, 08 Dec 2026 18:00:00 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "Instagram vai avisar pais quando menores interagirem com possíveis golpistas",
+      "description": "Os alertas miram golpes de sextorsão, exigem supervisão parental e estreiam em quatro países. A Meta ainda não deu prazo para o Brasil. Instagram vai avisar pais quando menores interagirem com possíveis golpistas",
+      "url": "https://tecnoblog.net/noticias/instagram-vai-avisar-pais-quando-menores-interagirem-com-possiveis-golpistas/",
+      "publishedAt": "Tue, 08 Dec 2026 16:53:37 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2022/03/instagram-capa-2.jpg",
+      "source": "Tecnoblog",
+      "content": "Pais e responsáveis passam a receber avisos de segurança que o Instagram já envia aos adolescentes (Imagem: Vitor Pádua / Tecnoblog) Resumo IA O Instagram avisa os responsáveis se o adolescente tenta seguir ou já conversa com um perfil suspeito de sextorsão. O alerta também chega se o adolescente interagiu recentemente com uma conta removida por esse tipo de golpe. O recurso está disponível nos Estados Unidos, no Reino Unido, no Canadá e na Austrália para famílias com supervisão parental ativa. Gerado com IA e revisado pela redação O Instagram começou a avisar pais e responsáveis quando adolescentes sob supervisão interagem com contas suspeitas de sextorsão. O recurso foi lançado nesta terça-feira (8) nos Estados Unidos, no Reino Unido, no Canadá e na Austrália. A Meta pretende ampliar a oferta do recurso, mas ainda não informou quando os alertas chegarão ao Brasil. Na sextorsão financeira, o golpista ameaça divulgar imagens íntimas para exigir dinheiro da vítima. O Instagram já enviava avisos de segurança a adolescentes em situações de risco. Com a mudança, a notificação chega também ao responsável vinculado à conta . Quando os responsáveis recebem o aviso O aviso sugere como conversar com o adolescente sobre os sinais do golpe (imagem: divulgação/Meta) O Instagram dispara o alerta quando o adolescente tenta seguir um perfil suspeito ou já conversa com uma dessas contas. Ele também avisa a família caso o jovem tenha interagido recentemente com uma conta que a Meta removeu por sextorsão. Nas três situações, o responsável e o adolescente recebem o aviso ao mesmo tempo. Segundo a Meta, os perfis suspeitos apresentam semelhanças com contas já removidas por esse tipo de golpe. O aviso explica o que aconteceu e oferece orientações para apoiar o adolescente. A atualização foi anunciada dias depois de a Meta afirmar que removeu mais de 1,8 milhão de contas suspeitas de sextorsão na Nigéria e na Costa do Marfim em três meses. Em investigações feitas neste ano, a empresa também tomou medidas contra mais de 59 mil contas do Facebook e do Instagram ligadas a três redes de sextorsão na Nigéria. Quais proteções já existem no Brasil? No Brasil, as Contas de Adolescente do Instagram já têm perfil privado e restringem mensagens de desconhecidos por padrão. Quem ativa a supervisão pela Central da Família pode ver com quem o jovem trocou mensagens nos últimos sete dias. A Meta já havia anunciado em maio a chegada ao Brasil de outro tipo de alerta para responsáveis . Ele é enviado quando o adolescente tenta buscar repetidamente, em pouco tempo, termos relacionados a suicídio ou automutilação. O Brasil também tem acesso ao Take It Down , que ajuda a evitar a circulação de imagens íntimas em plataformas participantes. Instagram vai avisar pais quando menores interagirem com possíveis golpistas",
+      "lang": "pt",
+      "depts": [
+        "Marketing",
+        "Financeiro",
+        "Educação"
+      ]
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "publishedAt": "Tue, 08 Dec 2026 15:01:22 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": [
+        "Jurídico",
+        "Educação"
+      ]
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "publishedAt": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "Echo Show 8 com Alexa aparece 37% mais barato antes do Natal",
+      "description": "Amazon Echo Show 8 (4.ª geração) tem tela de 8,7\" e suporte ao Alexa+; dispositivo de casa inteligente sai 37% mais barato no Pix no Mercado Livre e chega antes do Natal Echo Show 8 com Alexa aparece 37% mais barato antes do Natal",
+      "url": "https://tecnoblog.net/achados/echo-show-8-com-alexa-aparece-37-mais-barato-antes-do-natal/",
+      "publishedAt": "Tue, 08 Dec 2026 13:42:20 +0000",
+      "image": "https://www.youtube.com/embed/bkHvWiUbMgY",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "Amazon testa robô de entrega que sobe degraus",
+      "description": "Máquinas levam encomendas da van até a porta dos clientes. Testes acontecem em Austin, nos EUA, com supervisão humana. Amazon testa robô de entrega que sobe degraus",
+      "url": "https://tecnoblog.net/noticias/amazon-testa-robo-de-entrega-que-sobe-degraus/",
+      "publishedAt": "Tue, 08 Dec 2026 13:31:39 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/robo-amazon-2.jpg",
+      "source": "Tecnoblog",
+      "content": "Robô viaja na van e percorre o trecho final da entrega até a porta do cliente (imagem: reprodução/Amazon) Resumo IA Os robôs usam rodas em superfícies planas e pernas articuladas para vencer degraus e meios-fios. O teste ocorre em pequena escala, com transportadoras parceiras e supervisores da Amazon. Clientes podem recusar esse tipo de entrega pelo atendimento. A tecnologia vem da startup suíça RIVR. A Amazon ainda não anunciou um teste semelhante no Brasil. Gerado com IA e revisado pela redação A Amazon está testando robôs de entrega capazes de subir degraus em Austin, no estado americano do Texas. Os robôs usam tecnologia desenvolvida pela RIVR, startup suíça que a empresa comprou em março de 2026. As máquinas viajam nas vans de entrega e carregam as encomendas até a entrada das casas. A avaliação nas ruas começou após testes dentro das instalações da empresa. Cada uma das quatro pernas articuladas termina em uma roda. Em piso plano, o equipamento se desloca sobre as rodas. Quando encontra um degrau ou um meio-fio, usa as pernas para passar pelo obstáculo. Como os robôs ajudam nas entregas A Amazon avalia como dividir as tarefas entre os entregadores e os robôs (imagem: reprodução/Amazon) A Amazon quer avaliar se a máquina pode deixar um pacote na porta enquanto o entregador organiza as encomendas da próxima parada dentro da van. Em locais com mais de uma entrega, a empresa considera dividir tarefas entre o robô e o profissional. Funcionários da Amazon acompanham de perto os testes. O consultor Will Tjernlund filmou um robô no sul de Austin e relatou no X que uma pessoa o guiava com um controle portátil. A empresa não informou quanto do percurso os robôs conseguem fazer sozinhos. Um dos robôs em ação durante os testes em Austin (imagem: reprodução/X) Os clientes da área do teste podem pedir ao atendimento da Amazon para receber as encomendas sem a participação dos robôs. A empresa não divulgou quantas máquinas estão em operação, quanto tempo o teste deve durar nem se pretende levá-lo a outras cidades. Cidade já recebeu outro teste com robôs Em maio de 2025, antes da aquisição, a RIVR já tinha testado a tecnologia em Austin com a transportadora Veho. A parceria durou duas semanas e registrou mais de 400 entregas, com taxa de sucesso de 95%. A própria Amazon já havia feito testes com o Scout, robô de seis rodas que começou a percorrer calçadas no estado de Washington em 2019. A empresa encerrou os testes de rua em 2022, ano em que iniciou as entregas por drone do programa Prime Air nos Estados Unidos. Nos testes, a Amazon avalia como os robôs lidam com meios-fios e outros obstáculos (imagem: reprodução/Amazon) E no Brasil? A Amazon ainda não anunciou um teste de robôs para entregas domiciliares nem a operação do Prime Air no Brasil. Em março, o Tecnoblog mostrou a estreia do Amazon Now no Brasil , com entregas de itens de supermercado em até 15 minutos em áreas atendidas. A varejista lançou entregas no mesmo dia com horário agendado em São Paulo e no Rio de Janeiro, em dezembro de 2025. Amazon testa robô de entrega que sobe degraus",
+      "lang": "pt",
+      "depts": [
+        "Comercial"
+      ]
+    },
     {
       "title": "Nvidia s secret deal with Beijing regulators helped Chinese AI labs catch up",
       "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
@@ -35,67 +132,6 @@
       "lang": "en",
       "depts": [
         "Jurídico"
-      ]
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "publishedAt": "Sat, 05 Dec 2026 20:22:40 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "OpenAI s annualized revenue reportedly hovers at $50B",
-      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "publishedAt": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "lang": "en",
-      "depts": [
-        "Financeiro"
-      ]
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "publishedAt": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Para que serve o Muse da Meta? Saiba por que é diferente da Meta AI",
-      "description": "O Muse da Meta atua na automatização de rotinas online ao redigir e-mails, gerenciar reservas, acompanhar preços na web e outras atividades de múltiplas etapas Para que serve o Muse da Meta? Saiba por que é diferente da Meta AI",
-      "url": "https://tecnoblog.net/responde/para-que-serve-o-muse-da-meta-saiba-por-que-e-diferente-da-meta-ai/",
-      "publishedAt": "Thu, 03 Dec 2026 20:34:45 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/meta-muse-edited.jpg",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": [
-        "Gestão"
-      ]
-    },
-    {
-      "title": "LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
-      "description": "Levantamento classificou 40% das publicações como geradas por inteligência artificial. LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
-      "url": "https://tecnoblog.net/noticias/linkedin-quer-reduzir-ia-nos-posts-mas-dados-mostram-o-oposto/",
-      "publishedAt": "Thu, 03 Dec 2026 19:18:28 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2022/03/linkedin-capa-2.jpg",
-      "source": "Tecnoblog",
-      "content": "LinkedIn é rede com maior proporção de posts sintéticos, segundo levantamento (Imagem: Vitor Pádua / Tecnoblog) Resumo IA Quase 40% dos posts no LinkedIn são gerados por IA, segundo análise da GPTZero. O levantamento examinou mais de 10 milhões de posts e verificou que a proporção de conteúdo gerado por IA subiu de 30% em março para 42% em julho. O LinkedIn afirma ter reduzido em 40% as visualizações de posts classificados como AI slop (lixo de IA) desde abril. Gerado com IA e revisado pela redação Quatro em cada dez posts publicados no LinkedIn entre maio e outubro foram totalmente gerados por inteligência artificial, segundo uma nova análise da GPTZero, ferramenta de detecção de textos gerados por IA. Outros 5% apresentavam uma combinação de texto humano e produzido pr IA. O levantamento examinou mais de 10 milhões de posts vistos por usuários da extensão no período, segundo a Bloomberg . A proporção de posts gerados pela tecnologia subiu de cerca de 30% em março para 42% em julho, estabilizando-se depois disso. LinkedIn lidera entre as redes analisadas A análise envolveu também outras plataformas, como Facebook, X, Reddit e YouTube, mas a rede profissional apresentou a maior proporção de posts sintéticos . À agência, Alex Cui, cofundador e diretor de tecnologia da GPTZero , diz que o uso de IA parece ter se incorporado à dinâmica da rede. Na análise da empresa, o formato do LinkedIn favorece textos mais longos e polidos pelo apelo profissional, o que ajudaria a explicar a prevalência no uso de ferramentas generativas na plataforma. Não é a primeira vez que um estudo aponta essa alta quantidade de posts feitos por IA na plataforma. Em julho, um levantamento da ferramenta rival Pangram apontou que 41% das publicações com mais de 250 palavras seriam feitas por algum chatbot. Vale pontuar que nenhuma ferramenta de detecção de textos de IA pode confirmar se um texto é gerado ou não por IA — nem mesmo as marcas d água que têm sido aplicadas aos modelos mais populares. Rede tenta reduzir AI slop Botão Parece spam de IA aparece ao clicar nos três pontos acima do post (imagem: Tecnoblog) O LinkedIn, por sua vez, tenta controlar a publicação de conteúdos do tipo. A rede afirma que existe diferneça entre usar IA como apoio e gerar conteúdo em massa sem nenhuma contribuição relevante . É a mesma distinção feita por outras redes, como o X e o Instagram . Desde abril, a companhia diz ter reduzido em cerca de 40% as visualizações de posts classificados internamente como AI slop (ou lixo de IA). Em julho, também adicionou uma opção para denúncias em publicações que parece spam de IA . A proporção de conteúdo detectado teria deixado de crescer após isso, segundo a GPTZero, mas também não caiu. Parte do problema também estava nos comentários. No mês passado, o LinkedIn lançou uma ferramenta que, segundo a empresa, reduziu em mais de 20% as visualizações de comentários considerados lixos de IA. LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
-      "lang": "pt",
-      "depts": [
-        "Marketing"
       ]
     },
     {
@@ -506,46 +542,6 @@
       "image": "https://t.ctcdn.com.br/Am6VaUx8jmQtCNJCxA_znmbrltc=/700x394/smart/i1107289.png",
       "source": "Canaltech IA",
       "content": "O Departamento de Comércio dos Estados Unidos retirou nesta terça-feira (30) as restrições de exportação que pesavam sobre o Mythos 5 e o Fable 5 , os modelos de inteligência artificial mais avançados da Anthropic, dona do Claude. A liberação foi confirmada pela própria empresa e ocorre quase três semanas depois de o governo ter suspendido o acesso aos dois sistemas por risco à segurança nacional. Segundo a Reuters, o acesso ao Fable 5 será restaurado a partir desta quarta-feira (1º) , ficando disponível ao público em geral. Já o Mythos 5, direcionado à detecção de vulnerabilidades de cibersegurança, será liberado para um grupo maior de parceiros domésticos e internacionais do programa Glasswing, da Anthropic. Como começou a restrição Em 12 de junho, o governo americano incluiu os dois modelos em sua lista de tecnologias sob controle de exportação , impedindo o acesso de estrangeiros sem aprovação especial . Como a Anthropic não tinha como verificar a nacionalidade dos usuários em tempo real, a companhia optou por suspender o Fable 5 e o Mythos 5 para todo mundo. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - A decisão, segundo a Reuters, partiu de uma denúncia de pesquisadores da Amazon , que encontraram uma forma de contornar as proteções do Fable 5. Com essa brecha, o modelo passou a identificar falhas de software e, em um dos casos registrados, chegou a gerar código demonstrando como explorar uma vulnerabilidade. No último domingo (28), o governo abriu uma primeira exceção , permitindo o uso do Mythos 5 por organizações selecionadas e por funcionários da própria Anthropic, incluindo estrangeiros vinculados a esses grupos. O Fable 5 seguia fora do ar até esta terça. O Claude é, atualmente, a terceira IA mais utilizada no mundo (Imagem: Marcelo Fischer/Canaltech) Por que são modelos tão perigosos O Mythos 5 concentra as capacidades que mais preocupam o governo american",
-      "lang": "pt",
-      "depts": []
-    },
-    {
-      "title": "Português é o 3º idioma mais usado no ChatGPT",
-      "description": "O português é agora o terceiro idioma mais usado no ChatGPT , segundo dados da OpenAI divulgados no relatório OpenAI Signals. Ele fica atrás apenas do inglês e do espanhol. O levantamento também mostra que, pela primeira vez, mais da metade dos usuários ativos usa o ChatGPT principalmente em idiomas",
-      "url": "https://canaltech.com.br/inteligencia-artificial/portugues-e-o-3o-idioma-mais-usado-no-chatgpt/",
-      "publishedAt": "Wed, 01 Jul 2026 09:27:36 -0300",
-      "image": "https://t.ctcdn.com.br/elWRGd7DozFcUzbnLeKmr45Ecyw=/700x394/smart/i1137007.png",
-      "source": "Canaltech IA",
-      "content": "O português é agora o terceiro idioma mais usado no ChatGPT , segundo dados da OpenAI divulgados no relatório OpenAI Signals. Ele fica atrás apenas do inglês e do espanhol. O levantamento também mostra que, pela primeira vez, mais da metade dos usuários ativos usa o ChatGPT principalmente em idiomas diferentes do inglês. Em quarto, quinto e sexto lugar aparecem, respectivamente, o francês, o indonésio e o árabe. A análise mede as interações de usuários nos planos individuais do ChatGPT , incluindo as assinaturas Free (gratuito), Go, Plus e Pro. Além disso, os idiomas uzbeque, cazaque e birmanês foram os que mais cresceram em participação desde julho de 2023. O relatório também mostra que usuários mais antigos usam o ChatGPT com mais frequência. Após seis meses na plataforma, eles enviam, em média, 50% mais mensagens por dia e realizam o dobro de tarefas diferentes em relação ao início do uso. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - Português é o terceiro idioma mais usado no ChatGPT. (Imagem: Divulgação/OpenAI) Adoção do ChatGPT cresceu em todas as regiões O relatório também mostra que o uso do ChatGPT cresceu em todos os continentes desde julho de 2023, deixando a base de usuários mais global e diversa. O crescimento foi mais rápido na África, seguida pela Ásia, América do Sul, Europa, América do Norte e Oceania. Segundo a OpenAI, o crescimento foi mais rápido em países com menor Índice de Desenvolvimento Humano (IDH) , que registraram o maior aumento no número de usuários ativos por semana. O levantamento também aponta mudanças no perfil dos usuários. Pessoas com nomes tipicamente femininos representam a maior parte do uso global do ChatGPT. O Brasil, Colômbia, Polônia e Namíbia estão entre os países onde esse grupo supera os usuários com nomes tipicamente masculinos. Já Paquistão, Bangladesh, Angola, República Democrática do Congo e Mali têm a maior presença de",
-      "lang": "pt",
-      "depts": [
-        "Gestão"
-      ]
-    },
-    {
-      "title": "Novo sistema usará IA para \"traduzir\" o que o seu corpo realmente precisa",
-      "description": "A startup Vilo apresentou o Signal OS , um sistema operacional com inteligência artificial criado para anéis inteligentes . A proposta é transformar números de frequência cardíaca, sono e outros indicadores em orientações práticas sobre o que fazer com eles. O anúncio foi feito nesta terça-feira (30",
-      "url": "https://canaltech.com.br/inteligencia-artificial/novo-sistema-usara-ia-para-traduzir-o-que-o-seu-corpo-realmente-precisa/",
-      "publishedAt": "Wed, 01 Jul 2026 08:00:00 -0300",
-      "image": "https://t.ctcdn.com.br/4BlAeU73zGDl24KwhTRIfUE4ZkA=/700x394/smart/i1138901.png",
-      "source": "Canaltech IA",
-      "content": "A startup Vilo apresentou o Signal OS , um sistema operacional com inteligência artificial criado para anéis inteligentes . A proposta é transformar números de frequência cardíaca, sono e outros indicadores em orientações práticas sobre o que fazer com eles. O anúncio foi feito nesta terça-feira (30) e foi divulgado pelo site Android Police. A empresa afirma que dispositivos vestíveis já evoluíram na coleta de dados, mas ainda falham em explicar o significado desses números para quem os usa. Gee Gu, cofundador da Vilo ao lado de Andy Xu, descreveu o Signal OS como um sistema que ajuda o usuário a entender o que mudou no corpo , priorizar o que importa e transformar sinais corporais em suporte real. Como funciona o Signal OS O sistema reúne quatro frentes principais. A primeira é o Signals , um recurso de cartões que aponta alterações nos indicadores de saúde e sugere o que fazer a respeito. Já o Pulse funciona como um painel com o histórico de dados e tendências ao longo do tempo. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - Há ainda o Vibes , um chatbot com IA para tirar dúvidas sobre as informações coletadas, e uma camada dedicada à saúde da mulher . A Vilo descreve o Signal OS como uma plataforma \"ring-first\", ou seja, pensada primeiro para anéis inteligentes, e ela vai estrear no próprio anel da empresa. A companhia evita o terreno regulatório mais rígido reservado a dispositivos médicos. Segundo o comunicado oficial, a proposta do sistema é oferecer \"orientação de bem-estar e autoconhecimento, não diagnóstico ou tratamento\", o que dispensa aprovação de agências como a FDA, órgão regulador dos Estados Unidos. Fitbit já segue caminho parecido com o AI Coach e o Fitbit Air, usando IA para interpretar pontuações sem depender desse tipo de aval. Possível interface do app dedicado ao sistema, presente no vídeo de divulgação (Imagem: Reprodução/YouTube/VILO) Anel da Vilo",
-      "lang": "pt",
-      "depts": [
-        "Marketing",
-        "Comercial",
-        "Saúde",
-        "Educação"
-      ]
-    },
-    {
-      "title": "Caso do ChatGPT: o que a IA faz quando alguém relata um crime a ela",
-      "description": "Um agricultor de 36 anos foi preso em São Gabriel da Palha, no Espírito Santo, no dia 19 de junho, suspeito de planejar a morte do próprio filho, de 8 anos, para deixar de pagar pensão alimentícia. O plano foi identificado pela OpenAI, criadora do ChatGPT, a partir de mensagens trocadas pelo suspeit",
-      "url": "https://canaltech.com.br/inteligencia-artificial/caso-do-chatgpt-o-que-a-ia-faz-quando-alguem-relata-um-crime-a-ela/",
-      "publishedAt": "Wed, 01 Jul 2026 07:00:00 -0300",
-      "image": "https://t.ctcdn.com.br/Q9uqQatidyu4GTZGOKTDp0XrwdA=/700x394/smart/i1138899.png",
-      "source": "Canaltech IA",
-      "content": "Um agricultor de 36 anos foi preso em São Gabriel da Palha, no Espírito Santo, no dia 19 de junho, suspeito de planejar a morte do próprio filho, de 8 anos, para deixar de pagar pensão alimentícia. O plano foi identificado pela OpenAI, criadora do ChatGPT, a partir de mensagens trocadas pelo suspeito com a ferramenta , e repassado ao FBI — Polícia Federal dos Estados Unidos —, que acionou o Ministério da Justiça e a Polícia Civil capixaba. 🎧Ouça o Podcast Canaltech no Spotify 🎧Ouça o Podcast Canaltech na Deezer 🎧Ouça o Podcast Canaltech no Apple Podcasts O caso ganhou repercussão nacional e reacendeu uma dúvida recorrente sobre o papel da inteligência artificial: até que ponto um chatbot decide, denuncia ou apenas devolve ao usuário aquilo que ele já trazia consigo. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - \"Eu não acredito que a IA tenha feito denúncia, mas o fato é que a IA não tem valor moral. Ela vai te sugerir que você tome uma ação A, B ou C\", afirma Igor Baliberdin, designer estratégico, fundador da consultoria LOOOP e com mais de 20 anos de experiência na interseção entre design, negócios e tecnologia. O especialista afirma que ferramentas como ChatGPT, Gemini e Claude trabalham com análise probabilística . Ou seja, organizam cenários a partir do que o usuário relata, sem assumir a decisão final. O risco, segundo ele, está em transformar esse organizador de raciocínio em substituto de uma conversa com outra pessoa. Vieses herdados e responsabilidade dividida Baliberdin lembra que cada modelo de IA carrega o ponto de vista de quem o desenvolveu . \"Elas não são só seres que surgem do nada. Elas surgem a partir de um ponto de vista de humanidade, de sociedade\", diz. Essa diferença de comportamento entre ferramentas, segundo ele, também aparece em testes recentes que colocam agentes de diferentes IAs para interagir em ambientes simulados. Sobre quem responde ",
       "lang": "pt",
       "depts": []
     }
