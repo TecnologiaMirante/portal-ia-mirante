@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-10T00:26:10.780Z",
+  "updatedAt": "2026-12-11T02:57:52.855Z",
   "count": 40,
   "articles": [
+    {
+      "title": "O que é um agente de IA? Conheça as opções prontas para uso pessoal",
+      "description": "Diferente dos chatbots tradicionais, os agentes de inteligência artificial atuam sozinhos para cumprir metas em aplicativos conectados O que é um agente de IA? Conheça as opções prontas para uso pessoal",
+      "url": "https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal/",
+      "publishedAt": "Thu, 10 Dec 2026 20:07:12 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/ia-agente.jpg",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "description": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "publishedAt": "Thu, 10 Dec 2026 18:49:39 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": [
+        "RH",
+        "Educação"
+      ]
+    },
+    {
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "description": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "publishedAt": "Thu, 10 Dec 2026 16:39:55 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "OpenAI revela quanto o ChatGPT consome de água e energia por pedido",
+      "description": "Estudo estima gasto médio de 0,97 ml de água e 2,9 Wh de eletricidade por solicitação feita ao ChatGPT e ao Codex. OpenAI revela quanto o ChatGPT consome de água e energia por pedido",
+      "url": "https://tecnoblog.net/noticias/openai-revela-quanto-o-chatgpt-consome-de-agua-e-energia-por-pedido/",
+      "publishedAt": "Thu, 10 Dec 2026 15:02:51 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2023/06/sam-altman-3-capa.png",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": [
+        "Educação"
+      ]
+    },
+    {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "description": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "publishedAt": "Thu, 10 Dec 2026 14:58:02 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
     {
       "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
@@ -73,17 +133,6 @@
       "depts": []
     },
     {
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "description": "Google has launched its own breed of cute little AI helpers.",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "publishedAt": "Wed, 09 Dec 2026 14:30:00 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
       "title": "Investidores processam Duolingo e dizem que IA piorou o app",
       "description": "Empresa é acusada de omitir dos acionistas os efeitos de mais anúncios e do uso de inteligência artificial. Investidores processam Duolingo e dizem que IA piorou o app",
       "url": "https://tecnoblog.net/noticias/investidores-processam-duolingo-e-dizem-que-ia-piorou-o-app/",
@@ -107,67 +156,6 @@
       "lang": "pt",
       "depts": [
         "Gestão"
-      ]
-    },
-    {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "publishedAt": "Tue, 08 Dec 2026 19:45:07 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
-      "description": "Novo modelo do Gemini identifica elementos individualmente e permite alterações em uma imagem sem impactar o restante da cena. Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
-      "url": "https://tecnoblog.net/noticias/google-lanca-nano-banana-3-que-agora-permite-editar-objetos-separadamente/",
-      "publishedAt": "Tue, 08 Dec 2026 18:31:18 +0000",
-      "image": "https://www.youtube.com/embed/Np09kWcQXzU",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": []
-    },
-    {
-      "title": "Instagram vai avisar pais quando menores interagirem com possíveis golpistas",
-      "description": "Os alertas miram golpes de sextorsão, exigem supervisão parental e estreiam em quatro países. A Meta ainda não deu prazo para o Brasil. Instagram vai avisar pais quando menores interagirem com possíveis golpistas",
-      "url": "https://tecnoblog.net/noticias/instagram-vai-avisar-pais-quando-menores-interagirem-com-possiveis-golpistas/",
-      "publishedAt": "Tue, 08 Dec 2026 16:53:37 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2022/03/instagram-capa-2.jpg",
-      "source": "Tecnoblog",
-      "content": "Pais e responsáveis passam a receber avisos de segurança que o Instagram já envia aos adolescentes (Imagem: Vitor Pádua / Tecnoblog) Resumo IA O Instagram avisa os responsáveis se o adolescente tenta seguir ou já conversa com um perfil suspeito de sextorsão. O alerta também chega se o adolescente interagiu recentemente com uma conta removida por esse tipo de golpe. O recurso está disponível nos Estados Unidos, no Reino Unido, no Canadá e na Austrália para famílias com supervisão parental ativa. Gerado com IA e revisado pela redação O Instagram começou a avisar pais e responsáveis quando adolescentes sob supervisão interagem com contas suspeitas de sextorsão. O recurso foi lançado nesta terça-feira (8) nos Estados Unidos, no Reino Unido, no Canadá e na Austrália. A Meta pretende ampliar a oferta do recurso, mas ainda não informou quando os alertas chegarão ao Brasil. Na sextorsão financeira, o golpista ameaça divulgar imagens íntimas para exigir dinheiro da vítima. O Instagram já enviava avisos de segurança a adolescentes em situações de risco. Com a mudança, a notificação chega também ao responsável vinculado à conta . Quando os responsáveis recebem o aviso O aviso sugere como conversar com o adolescente sobre os sinais do golpe (imagem: divulgação/Meta) O Instagram dispara o alerta quando o adolescente tenta seguir um perfil suspeito ou já conversa com uma dessas contas. Ele também avisa a família caso o jovem tenha interagido recentemente com uma conta que a Meta removeu por sextorsão. Nas três situações, o responsável e o adolescente recebem o aviso ao mesmo tempo. Segundo a Meta, os perfis suspeitos apresentam semelhanças com contas já removidas por esse tipo de golpe. O aviso explica o que aconteceu e oferece orientações para apoiar o adolescente. A atualização foi anunciada dias depois de a Meta afirmar que removeu mais de 1,8 milhão de contas suspeitas de sextorsão na Nigéria e na Costa do Marfim em três meses. Em investigações feitas neste ano, a empresa também tomou medidas contra mais de 59 mil contas do Facebook e do Instagram ligadas a três redes de sextorsão na Nigéria. Quais proteções já existem no Brasil? No Brasil, as Contas de Adolescente do Instagram já têm perfil privado e restringem mensagens de desconhecidos por padrão. Quem ativa a supervisão pela Central da Família pode ver com quem o jovem trocou mensagens nos últimos sete dias. A Meta já havia anunciado em maio a chegada ao Brasil de outro tipo de alerta para responsáveis . Ele é enviado quando o adolescente tenta buscar repetidamente, em pouco tempo, termos relacionados a suicídio ou automutilação. O Brasil também tem acesso ao Take It Down , que ajuda a evitar a circulação de imagens íntimas em plataformas participantes. Instagram vai avisar pais quando menores interagirem com possíveis golpistas",
-      "lang": "pt",
-      "depts": [
-        "Marketing",
-        "Financeiro",
-        "Educação"
-      ]
-    },
-    {
-      "title": "Echo Show 8 com Alexa aparece 37% mais barato antes do Natal",
-      "description": "Amazon Echo Show 8 (4.ª geração) tem tela de 8,7\" e suporte ao Alexa+; dispositivo de casa inteligente sai 37% mais barato no Pix no Mercado Livre e chega antes do Natal Echo Show 8 com Alexa aparece 37% mais barato antes do Natal",
-      "url": "https://tecnoblog.net/achados/echo-show-8-com-alexa-aparece-37-mais-barato-antes-do-natal/",
-      "publishedAt": "Tue, 08 Dec 2026 13:42:20 +0000",
-      "image": "https://www.youtube.com/embed/bkHvWiUbMgY",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": []
-    },
-    {
-      "title": "Amazon testa robô de entrega que sobe degraus",
-      "description": "Máquinas levam encomendas da van até a porta dos clientes. Testes acontecem em Austin, nos EUA, com supervisão humana. Amazon testa robô de entrega que sobe degraus",
-      "url": "https://tecnoblog.net/noticias/amazon-testa-robo-de-entrega-que-sobe-degraus/",
-      "publishedAt": "Tue, 08 Dec 2026 13:31:39 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/robo-amazon-2.jpg",
-      "source": "Tecnoblog",
-      "content": "Robô viaja na van e percorre o trecho final da entrega até a porta do cliente (imagem: reprodução/Amazon) Resumo IA Os robôs usam rodas em superfícies planas e pernas articuladas para vencer degraus e meios-fios. O teste ocorre em pequena escala, com transportadoras parceiras e supervisores da Amazon. Clientes podem recusar esse tipo de entrega pelo atendimento. A tecnologia vem da startup suíça RIVR. A Amazon ainda não anunciou um teste semelhante no Brasil. Gerado com IA e revisado pela redação A Amazon está testando robôs de entrega capazes de subir degraus em Austin, no estado americano do Texas. Os robôs usam tecnologia desenvolvida pela RIVR, startup suíça que a empresa comprou em março de 2026. As máquinas viajam nas vans de entrega e carregam as encomendas até a entrada das casas. A avaliação nas ruas começou após testes dentro das instalações da empresa. Cada uma das quatro pernas articuladas termina em uma roda. Em piso plano, o equipamento se desloca sobre as rodas. Quando encontra um degrau ou um meio-fio, usa as pernas para passar pelo obstáculo. Como os robôs ajudam nas entregas A Amazon avalia como dividir as tarefas entre os entregadores e os robôs (imagem: reprodução/Amazon) A Amazon quer avaliar se a máquina pode deixar um pacote na porta enquanto o entregador organiza as encomendas da próxima parada dentro da van. Em locais com mais de uma entrega, a empresa considera dividir tarefas entre o robô e o profissional. Funcionários da Amazon acompanham de perto os testes. O consultor Will Tjernlund filmou um robô no sul de Austin e relatou no X que uma pessoa o guiava com um controle portátil. A empresa não informou quanto do percurso os robôs conseguem fazer sozinhos. Um dos robôs em ação durante os testes em Austin (imagem: reprodução/X) Os clientes da área do teste podem pedir ao atendimento da Amazon para receber as encomendas sem a participação dos robôs. A empresa não divulgou quantas máquinas estão em operação, quanto tempo o teste deve durar nem se pretende levá-lo a outras cidades. Cidade já recebeu outro teste com robôs Em maio de 2025, antes da aquisição, a RIVR já tinha testado a tecnologia em Austin com a transportadora Veho. A parceria durou duas semanas e registrou mais de 400 entregas, com taxa de sucesso de 95%. A própria Amazon já havia feito testes com o Scout, robô de seis rodas que começou a percorrer calçadas no estado de Washington em 2019. A empresa encerrou os testes de rua em 2022, ano em que iniciou as entregas por drone do programa Prime Air nos Estados Unidos. Nos testes, a Amazon avalia como os robôs lidam com meios-fios e outros obstáculos (imagem: reprodução/Amazon) E no Brasil? A Amazon ainda não anunciou um teste de robôs para entregas domiciliares nem a operação do Prime Air no Brasil. Em março, o Tecnoblog mostrou a estreia do Amazon Now no Brasil , com entregas de itens de supermercado em até 15 minutos em áreas atendidas. A varejista lançou entregas no mesmo dia com horário agendado em São Paulo e no Rio de Janeiro, em dezembro de 2025. Amazon testa robô de entrega que sobe degraus",
-      "lang": "pt",
-      "depts": [
-        "Comercial"
       ]
     },
     {
@@ -538,6 +526,20 @@
       "content": "Os usuários do Gemini, tanto na versão web quanto em celulares Android, têm relatado o aparecimento do “erro 1099” , uma falha que interrompe o uso da inteligência artificial. Quando isso acontece, o serviço deixa de responder, impedindo a continuidade da conversa. Segundo os relatos, o problema afeta os usuários da versão gratuita e os assinantes dos planos pagos . Em alguns casos, a falha aparece apenas ocasionalmente. Em outros, surge sempre que a pessoa tenta abrir ou usar o Gemini em determinado dispositivo. O erro também tem sido observado com frequência em smartphones da linha Pixel , principalmente ao acionar o Gemini pelo botão lateral. Também há relatos de que a falha acontece após um período de inatividade ou durante conversas longas no NotebookLM , o que pode indicar relação com o volume de informações que a IA precisa processar. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - O erro 1099 impede o funcionamento do Gemini e pode afetar usuários da versão web e do Android. (Imagem: Viviane França/Canaltech) O que é o “erro 1099” no Gemini? Segundo especialistas da Comunidade de Suporte do Google, o erro 1099 é uma falha nos servidores do Gemini . Isso significa que o problema não está no celular, no computador ou na conexão com a internet do usuário. As possíveis causas incluem: Falha de autenticação : ocorre quando há um problema na comunicação entre o dispositivo e os servidores do Gemini durante a verificação de acesso; Limite de contexto : o erro pode aparecer quando o prompt ou o histórico da conversa fica grande demais para ser processado pela IA; Limitação de memória : o sistema pode atingir o limite de recursos disponíveis durante o processamento da solicitação; Instabilidade do serviço : o código 1099 também costuma aparecer durante períodos de instabilidade ou indisponibilidade do Gemini. A falha está relacionada aos servidores do Google e pode interro",
       "lang": "pt",
       "depts": [
+        "Comercial"
+      ]
+    },
+    {
+      "title": "Virginia Fonseca tem “clone de IA” para conversar com fãs por até R$ 89",
+      "description": "A plataforma Versio funciona como um chatbot de IA na qual é possível conversar com versões inspiradas em especialistas e celebridades, como a influenciadora Virginia Fonseca . O serviço cobra até R$ 89 por mês para liberar conversas com os clones de IA inspirados em pessoas famosas, mas há uma vers",
+      "url": "https://canaltech.com.br/inteligencia-artificial/virginia-fonseca-tem-clone-de-ia-para-conversar-com-fas-por-ate-r-89/",
+      "publishedAt": "Thu, 02 Jul 2026 18:00:00 -0300",
+      "image": "https://t.ctcdn.com.br/k8MEe2l3PH5iKwUNiwyAeaBzMwA=/700x394/smart/i1139979.png",
+      "source": "Canaltech IA",
+      "content": "A plataforma Versio funciona como um chatbot de IA na qual é possível conversar com versões inspiradas em especialistas e celebridades, como a influenciadora Virginia Fonseca . O serviço cobra até R$ 89 por mês para liberar conversas com os clones de IA inspirados em pessoas famosas, mas há uma versão gratuita “escondida” . A ferramenta foi divulgada pela influenciadora nesta quarta-feira (1º) em post no Instagram. No caso, Fonseca simula uma situação em que uam seguidora pede sugestões de como se vestir para um jantar. De acordo com o site oficial, a Versio se difere de outros chatbots por ter sido treinada diretamente pelos especialistas mencionados . Algumas das personalidades disponíveis são o empresário e fisiculturista Renato Cariani, o empresário Carlos Wizard e a economista Nathalia Arcuri. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - O app funciona como um chatbot convencional e permite enviar arquivos nas conversas ao assinar os planos mais caros. Ver essa foto no Instagram Um post compartilhado por Virginia (@virginia) Versão gratuita fica escondida Um detalhe sobre o Versio chamou a atenção: o site oficial (inserido no perfil da marca vinculado ao post de Virgínia) exige uma assinatura paga para usar a plataforma, mas é possível usar uma versão gratuita por outro caminho . Os planos pagos partem de R$ 29 por mês a R$ 89 por mês. A página com os Termos de Uso não carrega no site oficial, mas pode ser acessada ao iniciar um pagamento. Lá, a empresa informa que existe uma versão gratuita com versões limitadas e tem um link para o serviç o, também disponível em aplicativo para Android e iOS (as versões não são divulgadas no site principal , vinculado ao perfil da marca no post de Virginia). O CT testou a IA que conversa como a influenciadora, mas há um limite diário de conversas na versão gratuita. Os planos pagos aumentam as taxas de uso diárias e permitem env",
+      "lang": "pt",
+      "depts": [
+        "Marketing",
         "Comercial"
       ]
     }
