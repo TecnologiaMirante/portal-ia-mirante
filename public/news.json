@@ -1,13 +1,95 @@
 {
-  "updatedAt": "2026-12-15T07:10:33.111Z",
+  "updatedAt": "2026-12-16T04:36:01.751Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Astra consegue identificar a escrita apenas pelo movimento da sua mão",
+      "description": "Usuários repercutem nova capacidade do modelo da OpenAI na internet. Versão foi anunciada no último dia 11 de dezembro. Astra consegue identificar a escrita apenas pelo movimento da sua mão",
+      "url": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
+      "publishedAt": "Wed, 16 Dec 2026 02:28:57 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/captura-de-tela-2026-12-15-212716-1060x616.png",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "Goodfire, one of OpenAI s safety auditors, raises $200M at $2.1B valuation",
+      "description": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "publishedAt": "Tue, 15 Dec 2026 23:35:00 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "description": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "publishedAt": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "Depois do Nubank, BTG Pactual também libera acesso de agentes",
+      "description": "Integração permite consultar gastos e investimentos pelo ChatGPT, Claude e Grok, mas não autoriza pagamentos ou transferências. Depois do Nubank, BTG Pactual também libera acesso de agentes",
+      "url": "https://tecnoblog.net/noticias/depois-do-nubank-btg-pactual-tambem-libera-acesso-de-agentes-de-ia/",
+      "publishedAt": "Tue, 15 Dec 2026 13:34:10 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/03/cartao-btg-pactual-1060x596.jpg",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": [
+        "Financeiro"
+      ]
+    },
+    {
+      "title": "ChatGPT agora pode controlar o Mac por voz ou texto",
+      "description": "Novo recurso Skydive move o cursor, clica e digita a partir de comandos de voz ou texto. Ferramenta já está disponível no Brasil para assinantes Pro. ChatGPT agora pode controlar o Mac por voz ou texto",
+      "url": "https://tecnoblog.net/noticias/chatgpt-agora-pode-controlar-o-mac-por-voz-ou-texto/",
+      "publishedAt": "Tue, 15 Dec 2026 12:45:46 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/titlecard-1060x596.png",
+      "source": "Tecnoblog",
+      "content": "Skydive estreia no aplicativo do ChatGPT para Mac (imagem: divulgação/OpenAI) Resumo IA O ChatGPT Skydive opera aplicativos no Mac e permite que o usuário mude as instruções enquanto a tarefa está em andamento. Em um teste da OpenAI, o tempo médio para concluir tarefas caiu de cerca de 11 para 2 minutos. Já em uma atualização separada, o ChatGPT passou a reunir os recursos das abas Chat e Work na mesma conversa. Gerado com IA e revisado pela redação A OpenAI começou a liberar o Skydive, recurso que permite ao ChatGPT utilizar o Mac a partir de instruções faladas ou digitadas. A ferramenta usa o que aparece na tela para mover o cursor, clicar em botões e digitar nos aplicativos. O usuário pode acompanhar cada etapa e mudar as instruções enquanto a IA trabalha. A distribuição começou no aplicativo do ChatGPT para macOS . O Brasil está entre os mercados que recebem o recurso no plano Pro. No ChatGPT Business, o Skydive é liberado para quem tem licença Premium. A OpenAI também pretende levar o recurso ao Windows, mas ainda não tem data de lançamento. You speak. Skydive does. Introducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed. Rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK,… pic.twitter.com/ZPcwFNgi4P &mdash; OpenAI (@OpenAI) December 14, 2026 Como o Skydive controla o Mac? Para ativar o recurso, o usuário deve clicar no ícone ao lado do perfil, na parte inferior da barra lateral do ChatGPT. Na configuração inicial, o macOS pede permissões para a ferramenta visualizar a tela e interagir com os aplicativos. Quem prefere só digitar pode dispensar o acesso ao microfone. Durante a sessão, é possível alternar entre voz e texto e interromper a tarefa pelo botão de pausa. Ilustração mostra como o Skydive indica a tarefa em andamento e oferece um botãode pausa (imagem: divulgação/OpenAI) A IA também pode fazer anotações na tela e marcar onde o usuário deve clicar. Em um vídeo de divulgação, a OpenAI mostra o recurso em uma sequência que vai da modelagem e da pintura de um foguete à animação da decolagem. O controle direto dos aplicativos é um diferencial em relação ao ChatGPT Agent lançado em 2025, que executava as tarefas em uma máquina virtual. Para reduzir a demora entre uma ação e outra, o Skydive recebe uma transmissão contínua da tela. O sistema anterior enviava uma nova captura a cada etapa. Nos testes da OpenAI , o intervalo entre identificar um elemento na tela e clicar nele diminuiu. Em uma avaliação separada, a OSWorld 2.1, o tempo médio por tarefa caiu de cerca de 11 para 2 minutos, com precisão semelhante. No uso cotidiano, o desempenho ainda depende de quanto os aplicativos e sites demoram para responder. Skydive compartilha a cota com ChatGPT e Codex O Skydive consome a cota compartilhada do plano enquanto executa ações ou fica à escuta, mesmo que o usuário não fale. Se toda a cota semanal for usada no modo padrão do Skydive, a OpenAI estima 5 horas nos planos Pro 100 e Business Premium, 10 no Pro 200 e 25 no Pro 500. OpenAI apresenta o Skydive como ferramenta para acompanhar e orientar o trabalho da IA em tempo real (imagem: divulgação/OpenAI) A empresa afirma que não guarda imagens ou vídeos da tela nem o áudio do microfone capturado pelo Skydive. Se os sistemas de segurança sinalizarem um problema, a OpenAI pode guardar a transcrição dos pedidos, um resumo do que apareceu na tela e um registro das ações. O recurso também faz uma pausa para que o usuário revise certas ações, como o envio de uma mensagem ou a exclusão definitiva de um arquivo. Em paralelo, a OpenAI integrou à conversa principal as funções do ChatGPT Work, lançado em julho . Na mesma conversa, o usuário pode tirar uma dúvida, pedir uma apresentação, editar um arquivo na nuvem ou usar o navegador integrado. A mudança começa a chegar aos assinantes dos planos Plus, Pro e Business. O Codex segue em uma área própria do aplicativo para computador. ChatGPT agora pode controlar o Mac por voz ou texto",
+      "lang": "pt",
+      "depts": [
+        "Gestão",
+        "Educação"
+      ]
+    },
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "description": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "publishedAt": "Tue, 15 Dec 2026 12:24:20 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "description": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
     {
       "title": "Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
       "description": "Novo agente de IA do Google reúne conversas e tarefas no mesmo chat. Integração permite que IA aja de forma autônoma em segundo plano. Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
       "url": "https://tecnoblog.net/noticias/gemini-repete-chatgpt-e-integra-agente-de-ia-para-trabalhar-sozinho/",
       "publishedAt": "Mon, 14 Dec 2026 19:58:40 +0000",
-      "image": "https://www.youtube.com/embed/ir8ZetarnDk",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/06/capas-google-gemini-2026-5-1060x596.png",
       "source": "Tecnoblog",
       "content": null,
       "lang": "pt",
@@ -42,7 +124,7 @@
       "description": "Novidade chega primeiro a parte dos clientes Croma e Ultravioleta. Compras preparadas por agentes de IA dependem de aprovação no app do banco. Nubank libera ChatGPT, Claude e outros agentes de IA direto na conta",
       "url": "https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta/",
       "publishedAt": "Mon, 14 Dec 2026 17:43:48 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2022/04/nubank_capa-5_tb.jpg",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2022/04/nubank_capa-5_tb-1060x596.jpg",
       "source": "Tecnoblog",
       "content": null,
       "lang": "pt",
@@ -67,7 +149,7 @@
       "description": "Amazon Echo Spot de 2.ª geração tem alto-falante frontal e suporte ao Alexa+; relógio inteligente sai 47% mais em conta no Pix e chega para presentear no Natal Chega pro Natal: Echo Spot com Alexa+ fica 47% mais barato no Mercado Livre",
       "url": "https://tecnoblog.net/achados/chega-pro-natal-echo-spot-com-alexa-fica-47-mais-barato-no-mercado-livre/",
       "publishedAt": "Mon, 14 Dec 2026 15:54:59 +0000",
-      "image": "https://www.youtube.com/embed/5JADJuMTFKE",
+      "image": "https://tecnoblog.net/wp-content/themes/tb/blocks/toc-oferta/img/ml.png",
       "source": "Tecnoblog",
       "content": "47% OFF Ver preço Echo Spot (2024) R$ 479,00 R$ 899,00 47% OFF Prós Tela para relógio e widgets Boa qualidade de áudio Compatível com Matter Contras Tela pequena para conteúdos visuais Não realiza chamadas de vídeo PIX 47% OFF Ver preço Participe dos canais de ofertas do Achados do TB WhatsApp Telegram O Echo Spot de 2.ª geração está saindo por apenas R$ 479 no Pix no Mercado Livre. O despertador inteligente da Amazon, com alto-falante de 1,73 e suporte à Alexa, recebe desconto de 47% sobre o preço base de R$ 899 e chega antes do Natal. Echo Spot (2024) suporta Alexa e tem boa qualidade de áudio Lançado em 2024, o Echo Spot de segunda geração tem como principal diferencial um alto-falante frontal de 1,73 na frente, que promete vocais nítidos e graves profundos , segundo a Amazon. Com ele, é possível reproduzir músicas, audiolivros e podcasts com qualidade, além de ouvir respostas da Alexa. Falando na assistente, o gadget permite ao usuário dar comandos de voz para obter informações sobre o clima, criar lembretes, solicitar músicas, controlar dispositivos de Internet das Coisas e configurar alarmes. Ele também é compatível com o serviço Alexa+ , que oferece respostas mais fluidas via soluções generativas. O display touch frontal de 2,83 e resolução de 320 x 240 pixels tem brilho forte e cores bem definidas, embora seja menor que o circular do modelo de 1.ª geração. Ele oferece boa responsividade na navegação de menus, e permite atender chamadas de voz realizadas por outros dispositivos Echo. Echo Spot de 2.ª geração oferece integração com a Alexa (imagem: Divulgação/Amazon) O Echo Spot de 2.ª geração ( apenas R$ 479 no Pix ) oferece controles de privacidade e pode ser personalizado para uso por crianças por meio do Amazon Kids, que bloqueia compras por voz, filtra conteúdo inadequado e oferece respostas da Alexa mais adequadas aos pequenos. Aviso de ética: ao clicar em um link de afiliado, o preço não muda para você e recebemos uma comissão. Chega pro Natal: Echo Spot com Alexa+ fica 47% mais barato no Mercado Livre",
       "lang": "pt",
@@ -84,43 +166,6 @@
       "source": "TechCrunch AI",
       "content": null,
       "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "publishedAt": "Sat, 12 Dec 2026 18:00:00 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "lang": "en",
-      "depts": [
-        "RH"
-      ]
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "description": "OpenAI reportedly missed most of its revenue targets in November.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "publishedAt": "Sat, 12 Dec 2026 17:27:55 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": [
-        "Financeiro"
-      ]
-    },
-    {
-      "title": "O que é um agente de IA? Conheça as opções prontas para uso pessoal",
-      "description": "Diferente dos chatbots tradicionais, os agentes de inteligência artificial atuam sozinhos para cumprir metas em aplicativos conectados O que é um agente de IA? Conheça as opções prontas para uso pessoal",
-      "url": "https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal/",
-      "publishedAt": "Thu, 10 Dec 2026 20:07:12 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/ia-agente.jpg",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
       "depts": []
     },
     {
@@ -492,59 +537,6 @@
       "lang": "pt",
       "depts": [
         "Comercial"
-      ]
-    },
-    {
-      "title": "Virginia Fonseca tem “clone de IA” para conversar com fãs por até R$ 89",
-      "description": "A plataforma Versio funciona como um chatbot de IA na qual é possível conversar com versões inspiradas em especialistas e celebridades, como a influenciadora Virginia Fonseca . O serviço cobra até R$ 89 por mês para liberar conversas com os clones de IA inspirados em pessoas famosas, mas há uma vers",
-      "url": "https://canaltech.com.br/inteligencia-artificial/virginia-fonseca-tem-clone-de-ia-para-conversar-com-fas-por-ate-r-89/",
-      "publishedAt": "Thu, 02 Jul 2026 18:00:00 -0300",
-      "image": "https://t.ctcdn.com.br/k8MEe2l3PH5iKwUNiwyAeaBzMwA=/700x394/smart/i1139979.png",
-      "source": "Canaltech IA",
-      "content": "A plataforma Versio funciona como um chatbot de IA na qual é possível conversar com versões inspiradas em especialistas e celebridades, como a influenciadora Virginia Fonseca . O serviço cobra até R$ 89 por mês para liberar conversas com os clones de IA inspirados em pessoas famosas, mas há uma versão gratuita “escondida” . A ferramenta foi divulgada pela influenciadora nesta quarta-feira (1º) em post no Instagram. No caso, Fonseca simula uma situação em que uam seguidora pede sugestões de como se vestir para um jantar. De acordo com o site oficial, a Versio se difere de outros chatbots por ter sido treinada diretamente pelos especialistas mencionados . Algumas das personalidades disponíveis são o empresário e fisiculturista Renato Cariani, o empresário Carlos Wizard e a economista Nathalia Arcuri. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - O app funciona como um chatbot convencional e permite enviar arquivos nas conversas ao assinar os planos mais caros. Ver essa foto no Instagram Um post compartilhado por Virginia (@virginia) Versão gratuita fica escondida Um detalhe sobre o Versio chamou a atenção: o site oficial (inserido no perfil da marca vinculado ao post de Virgínia) exige uma assinatura paga para usar a plataforma, mas é possível usar uma versão gratuita por outro caminho . Os planos pagos partem de R$ 29 por mês a R$ 89 por mês. A página com os Termos de Uso não carrega no site oficial, mas pode ser acessada ao iniciar um pagamento. Lá, a empresa informa que existe uma versão gratuita com versões limitadas e tem um link para o serviç o, também disponível em aplicativo para Android e iOS (as versões não são divulgadas no site principal , vinculado ao perfil da marca no post de Virginia). O CT testou a IA que conversa como a influenciadora, mas há um limite diário de conversas na versão gratuita. Os planos pagos aumentam as taxas de uso diárias e permitem env",
-      "lang": "pt",
-      "depts": [
-        "Marketing",
-        "Comercial"
-      ]
-    },
-    {
-      "title": "Por que o próximo ciclo computacional precisa ser construído para todos",
-      "description": "Nos últimos três anos, a capacidade computacional global dedicada à inteligência artificial cresceu aproximadamente 100 vezes . É uma das revoluções tecnológicas mais impactantes das últimas décadas. A IA já chegou indiscutivelmente. Mas a questão que surge agora é: ela está acessível a todos? De um",
-      "url": "https://canaltech.com.br/colunas/por-que-o-proximo-ciclo-computacional-precisa-ser-construido-para-todos/",
-      "publishedAt": "Thu, 02 Jul 2026 10:43:03 -0300",
-      "image": "https://t.ctcdn.com.br/nZ6sNq7PsgAB4H-oy5G3Tk3upoA=/700x394/smart/i1003705.png",
-      "source": "Canaltech IA",
-      "content": "Nos últimos três anos, a capacidade computacional global dedicada à inteligência artificial cresceu aproximadamente 100 vezes . É uma das revoluções tecnológicas mais impactantes das últimas décadas. A IA já chegou indiscutivelmente. Mas a questão que surge agora é: ela está acessível a todos? De um lado, temos modelos cada vez mais capazes, infraestruturas de bilhões de dólares, parcerias entre algumas das maiores empresas do planeta. De outro, desenvolvedores independentes, pesquisadores em países emergentes, startups sem acesso a crédito cloud e laboratórios universitários com acesso limitado. O próximo ciclo computacional pode encontrar caminhos para solucionar essa assimetria. O problema não é só hardware Quando falamos em democratizar a IA, GPUs e custos de treinamento são pontos importantes, mas há um gargalo além do hardware: a dependência de ecossistemas fechados que prendem desenvolvedores a plataformas específicas e concentram o poder de inovação nas mãos de poucos. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - A analogia com o software é útil aqui. O movimento open source levou décadas para amadurecer, mas hoje a infraestrutura que sustenta a internet é majoritariamente aberta . Isso porque a inovação aberta com frequência se mostrou altamente resiliente e amplamente adotada em comparação com alternativas proprietárias. A IA está no começo do mesmo caminho. Plataformas abertas saltaram de nichos experimentais para infraestrutura de produção em escala global. Um pesquisador no Brasil, na Índia ou na Nigéria pode acessar hoje muitas das mesmas ferramentas utilizadas por grandes centros de tecnologia — desde que disponha de recursos de hardware adequados . A IA que mora no seu dispositivo Outra transformação relevante: a migração da IA da nuvem para o dispositivo. Processadores modernos com NPUs integradas permitem rodar inteligência artificial localmente , sem",
-      "lang": "pt",
-      "depts": [
-        "Financeiro",
-        "Comercial",
-        "Educação"
-      ]
-    },
-    {
-      "title": "Fable e Mythos 5: governo Trump libera IAs mais perigosas da Anthropic",
-      "description": "O Departamento de Comércio dos Estados Unidos retirou nesta terça-feira (30) as restrições de exportação que pesavam sobre o Mythos 5 e o Fable 5 , os modelos de inteligência artificial mais avançados da Anthropic, dona do Claude. A liberação foi confirmada pela própria empresa e ocorre quase três s",
-      "url": "https://canaltech.com.br/inteligencia-artificial/fable-e-mythos-5-governo-trump-libera-ias-mais-perigosas-da-anthropic/",
-      "publishedAt": "Wed, 01 Jul 2026 12:00:00 -0300",
-      "image": "https://t.ctcdn.com.br/Am6VaUx8jmQtCNJCxA_znmbrltc=/700x394/smart/i1107289.png",
-      "source": "Canaltech IA",
-      "content": "O Departamento de Comércio dos Estados Unidos retirou nesta terça-feira (30) as restrições de exportação que pesavam sobre o Mythos 5 e o Fable 5 , os modelos de inteligência artificial mais avançados da Anthropic, dona do Claude. A liberação foi confirmada pela própria empresa e ocorre quase três semanas depois de o governo ter suspendido o acesso aos dois sistemas por risco à segurança nacional. Segundo a Reuters, o acesso ao Fable 5 será restaurado a partir desta quarta-feira (1º) , ficando disponível ao público em geral. Já o Mythos 5, direcionado à detecção de vulnerabilidades de cibersegurança, será liberado para um grupo maior de parceiros domésticos e internacionais do programa Glasswing, da Anthropic. Como começou a restrição Em 12 de junho, o governo americano incluiu os dois modelos em sua lista de tecnologias sob controle de exportação , impedindo o acesso de estrangeiros sem aprovação especial . Como a Anthropic não tinha como verificar a nacionalidade dos usuários em tempo real, a companhia optou por suspender o Fable 5 e o Mythos 5 para todo mundo. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - A decisão, segundo a Reuters, partiu de uma denúncia de pesquisadores da Amazon , que encontraram uma forma de contornar as proteções do Fable 5. Com essa brecha, o modelo passou a identificar falhas de software e, em um dos casos registrados, chegou a gerar código demonstrando como explorar uma vulnerabilidade. No último domingo (28), o governo abriu uma primeira exceção , permitindo o uso do Mythos 5 por organizações selecionadas e por funcionários da própria Anthropic, incluindo estrangeiros vinculados a esses grupos. O Fable 5 seguia fora do ar até esta terça. O Claude é, atualmente, a terceira IA mais utilizada no mundo (Imagem: Marcelo Fischer/Canaltech) Por que são modelos tão perigosos O Mythos 5 concentra as capacidades que mais preocupam o governo american",
-      "lang": "pt",
-      "depts": []
-    },
-    {
-      "title": "Português é o 3º idioma mais usado no ChatGPT",
-      "description": "O português é agora o terceiro idioma mais usado no ChatGPT , segundo dados da OpenAI divulgados no relatório OpenAI Signals. Ele fica atrás apenas do inglês e do espanhol. O levantamento também mostra que, pela primeira vez, mais da metade dos usuários ativos usa o ChatGPT principalmente em idiomas",
-      "url": "https://canaltech.com.br/inteligencia-artificial/portugues-e-o-3o-idioma-mais-usado-no-chatgpt/",
-      "publishedAt": "Wed, 01 Jul 2026 09:27:36 -0300",
-      "image": "https://t.ctcdn.com.br/elWRGd7DozFcUzbnLeKmr45Ecyw=/700x394/smart/i1137007.png",
-      "source": "Canaltech IA",
-      "content": "O português é agora o terceiro idioma mais usado no ChatGPT , segundo dados da OpenAI divulgados no relatório OpenAI Signals. Ele fica atrás apenas do inglês e do espanhol. O levantamento também mostra que, pela primeira vez, mais da metade dos usuários ativos usa o ChatGPT principalmente em idiomas diferentes do inglês. Em quarto, quinto e sexto lugar aparecem, respectivamente, o francês, o indonésio e o árabe. A análise mede as interações de usuários nos planos individuais do ChatGPT , incluindo as assinaturas Free (gratuito), Go, Plus e Pro. Além disso, os idiomas uzbeque, cazaque e birmanês foram os que mais cresceram em participação desde julho de 2023. O relatório também mostra que usuários mais antigos usam o ChatGPT com mais frequência. Após seis meses na plataforma, eles enviam, em média, 50% mais mensagens por dia e realizam o dobro de tarefas diferentes em relação ao início do uso. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - Português é o terceiro idioma mais usado no ChatGPT. (Imagem: Divulgação/OpenAI) Adoção do ChatGPT cresceu em todas as regiões O relatório também mostra que o uso do ChatGPT cresceu em todos os continentes desde julho de 2023, deixando a base de usuários mais global e diversa. O crescimento foi mais rápido na África, seguida pela Ásia, América do Sul, Europa, América do Norte e Oceania. Segundo a OpenAI, o crescimento foi mais rápido em países com menor Índice de Desenvolvimento Humano (IDH) , que registraram o maior aumento no número de usuários ativos por semana. O levantamento também aponta mudanças no perfil dos usuários. Pessoas com nomes tipicamente femininos representam a maior parte do uso global do ChatGPT. O Brasil, Colômbia, Polônia e Namíbia estão entre os países onde esse grupo supera os usuários com nomes tipicamente masculinos. Já Paquistão, Bangladesh, Angola, República Democrática do Congo e Mali têm a maior presença de",
-      "lang": "pt",
-      "depts": [
-        "Gestão"
       ]
     }
   ]
