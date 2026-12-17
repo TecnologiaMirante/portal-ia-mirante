@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-16T19:43:39.501Z",
+  "updatedAt": "2026-12-17T16:09:49.076Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Frontier labs aren t opening up AI chatbots for user safety testing",
+      "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "publishedAt": "Thu, 17 Dec 2026 15:21:16 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": [
+        "Saúde"
+      ]
+    },
+    {
+      "title": "“P*to com a OpenAI”: assinantes se revoltam com ChatGPT após mudança",
+      "description": "Chats mais avançados passam a dividir cota com o Codex, ferramenta de programação da empresa. Em novembro, a OpenAI já previa que assinantes mais intensivos seriam impactados. “P*to com a OpenAI”: assinantes se revoltam com ChatGPT após mudança",
+      "url": "https://tecnoblog.net/noticias/pto-com-a-openai-assinantes-se-revoltam-com-chatgpt-apos-mudanca/",
+      "publishedAt": "Thu, 17 Dec 2026 15:14:56 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-chatgpt-revolta-1060x596.jpg",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "publishedAt": "Thu, 17 Dec 2026 00:21:58 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "lang": "en",
+      "depts": [
+        "RH"
+      ]
+    },
+    {
+      "title": "Ar-condicionado inteligente: 10 modelos com Wi-Fi, IA e controle por aplicativo",
+      "description": "Guia reúne os melhores aparelhos de ar-condicionado smart com Wi-Fi nativo e recursos de IA em 2026; modelos têm controle remoto e rotinas no app Ar-condicionado inteligente: 10 modelos com Wi-Fi, IA e controle por aplicativo",
+      "url": "https://tecnoblog.net/guias/melhor-ar-condicionado-inteligente/",
+      "publishedAt": "Wed, 16 Dec 2026 21:45:31 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/electrolux-color-adapt-inverter-yi12f-capa-1060x596.png",
+      "source": "Tecnoblog",
+      "content": "Ar-condicionado da Electrolux pode ser personalizado para se adaptar ao ambiente (Imagem: Divulgação/Electrolux) Um ar-condicionado inteligente permite ajustar a temperatura, programar horários e acompanhar o funcionamento pelo celular, mesmo quando você está longe de casa. Alguns modelos também usam inteligência artificial para adaptar a climatização aos hábitos de uso, enquanto outros oferecem integração para receber comandos de voz. Neste guia, reunimos 10 modelos de ar-condicionado smart que valem a pena em 2026. Os modelos têm Wi-Fi nativo, controle por aplicativo e ajustes automáticos, para quem busca mais praticidade na rotina ou quer integrar a climatização à casa conectada. Melhor escolha 1 Samsung WindFree AI Inverter (12.000 BTUs) Climatização inteligente com IA, controle via celular, sem vento direto, tecnologia Inverter e bivolt para máximo conforto. 2 Midea AI Ecomaster Inverter (9.000 BTUs) Eficiente e sustentável, une IA, controle de umidade e comandos de voz com ótimo custo-benefício e gestão total via app. Ver preço 30% OFF Ver preço 3 LG Dual Inverter AI Voice (12.000 BTUs) Sinta o máximo conforto com IA que aprende seus hábitos, controle por voz e celular, além de alta economia de energia. 40% OFF Ver preço 4 Samsung WindFree AI Pro Inverter (12.000 BTUs) Conforto sem vento direto, controle via SmartThings e monitoramento de consumo para máxima eficiência e economia. 6% OFF Ver preço 8% OFF Ver preço 10% OFF Ver preço Ver preço 5 Gree G-Top Auto Inverter (12.000 BTUs) Controle via Wi-Fi, Alexa e Google, tecnologia Inverter e iFeel para máxima eficiência e conforto ajustado ao seu ambiente. 6 Gree G-Side Auto Inverter (9.000 BTUs) Eficiente e durável, com compressor Inverter que ajusta a potência e tecnologia GoldenFin para maior proteção das serpentinas. Ver preço 7 Electrolux Color Adapt Inverter Wi-Fi (12.000 BTUs) Controle via Wi-Fi e voz, design personalizável, ar indireto e ajuste automático Auto Sense para máximo conforto e praticidade. Ver preço Ver preço 8 Elgin Eco Inverter III Wi-Fi (12.000 BTUs) Controle por app e voz, tecnologia I Feel, alta eficiência energética classe A e economia superior com IDRS de 7,0. 10% OFF Ver preço 9 Hisense Split Hi-Efficiency Wi-Fi (9.000 BTUs) Ar-condicionado silencioso com Wi-Fi, controle por voz, auto-limpeza, serpentina de cobre e 10 anos de garantia no compressor. 37% OFF Ver preço Ver preço 10 Daikin Split Inverter Wi-Fi (9.000 BTUs) Controle via Wi-Fi e voz, alta eficiência energética e funções inteligentes para máximo conforto e economia no seu dia a dia. Aviso de ética: ao clicar em um link de afiliado, o preço não muda para você e recebemos uma comissão. if(typeof handle_redirect!=='function'){async function handle_redirect(cupom){try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(cupom.textContent);}else{var t=document.createElement('textarea');t.value=cupom.textContent;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();document.execCommand('copy');document.body.removeChild(t);}cupom.classList.add('copied');cupom.dataset.text='Cupom copiado!';}catch(err){console.error('Erro ao copiar para a área de transferência',err);}}} Top 10 aparelhos de ar-condicionado inteligentes em 2026 Samsung WindFree AI Inverter (12.000 BTUs) Midea AI Ecomaster Inverter (9.000 BTUs) LG Dual Inverter AI Voice (12.000 BTUs) Samsung WindFree AI Pro Inverter (12.000 BTUs) Gree G-Top Auto Inverter (12.000 BTUs) Gree G-Side Auto Inverter (9.000 BTUs) Electrolux Color Adapt Inverter Wi-Fi (12.000 BTUs) Elgin Eco Inverter III Wi-Fi (12.000 BTUs) Hisense Split Hi-Efficiency Wi-Fi (9.000 BTUs) Daikin Split Inverter Wi-Fi (9.000 BTUs) Como escolher o melhor ar-condicionado inteligente em 2026? Todo ar-condicionado com Wi-Fi é inteligente? Como saber quantos BTUs são ideais para meu ambiente? Como saber se o ar-condicionado inteligente tem Wi-Fi nativo? Quais são as vantagens de ter um ar-condicionado smart em 2026? Qual a diferença entre ar-condicionado inverter e ar-condicionado inteligente? Como a inteligência artificial funciona em um ar-condicionado smart? Ar-condicionado inteligente gasta menos energia elétrica? Samsung WindFree AI Inverter (12.000 BTUs) Samsung WindFree AI Inverter (12.000 BTUs) Prós WindFree reduz a sensação de vento direto SmartThings permite controlar o aparelho pelo celular IA adapta a climatização aos hábitos de uso PowerVolt funciona em redes de 127 V e 220 V Inverter ajuda a manter a temperatura estável Contras Painel WindFree exige limpeza periódica Resfriamento inicial mais lento no modo WindFree IDRS fica abaixo dos modelos mais eficientes da seleção Participe dos canais de ofertas do Achados do TB WhatsApp Telegram O Samsung WindFree AI é um ar-condicionado split inverter de 12.000 BTU/h que se diferencia pela distribuição de ar sem vento direto. O modo WindFree libera o ar por meio de microfuros na unidade interna, reduzindo a sensação de corrente de ar sobre as pessoas. O modelo oferece conexão Wi-Fi e integração com o aplicativo SmartThings, que permite controlar o funcionamento pelo celular. A inteligência artificial procura adaptar a climatização aos hábitos de uso , enquanto a tecnologia Digital Inverter ajusta a velocidade do compressor conforme a necessidade do ambiente. Ele é bivolt, tem ciclo frio e utiliza fluido R32. Segundo os dados do Inmetro, apresenta IDRS (Índice de Desempenho de Resfriamento Sazonal) de 6,0 Wh/Wh e classificação energética A, com consumo anual de 485 kWh. O consumo real pode variar conforme o tempo de uso e as condições do ambiente. Midea AI Ecomaster Inverter (9.000 BTUs) Midea AI Ecomaster Inverter (9.000 BTUs) R$ 2.099,99 Prós Boa eficiência energética Automações com IA Controle de umidade Usa fluido refrigerante R-32 Preço competitivo Integração completa via app Comandos de voz Contras Base integrada dificulta a remoção da bandeja para limpeza Alimentação limitada a redes de 220 V R$ 2.099,99 Magazine Luiza R$ 2.330,02 Mercado Livre Participe dos canais de ofertas do Achados do TB WhatsApp Telegram O Midea AI Ecomaster é um split inverter de 9.000 BTU/h que reúne recursos de automação e controle pelo celular. O modelo permite acessar funções pelo aplicativo SmartHome, incluindo ajustes de temperatura e programação. A proposta é facilitar o controle da climatização sem depender sempre do controle remoto. Entre os recursos, a função Brisa Indireta procura reduzir o fluxo de ar direcionado às pessoas, enquanto o Air Magic utiliza ionização no tratamento do ar. O aparelho também conta com funções de autolimpeza e outra voltada à otimização da eficiência durante o funcionamento. O modelo tem ciclo frio, alimentação de 220 V e utiliza refrigerante R32. Na tabela do Inmetro, apresenta IDRS de 7,6 Wh/Wh, classificação energética A e consumo anual de 286,8 kWh. Esses números ajudam a comparar sua eficiência com a de outros aparelhos da mesma categoria. LG Dual Inverter AI Voice (12.000 BTUs) LG Dual Inverter AI Voice (12.000 BTUs) R$ 2.378,00 Prós IA adapta a climatização aos hábitos de uso ThinQ permite controlar o aparelho pelo celular Comandos de voz facilitam os ajustes Controle de Energia oferece quatro níveis de limitação Inverter ajusta a refrigeração conforme a demanda Contras Direcionamento lateral do fluxo de ar manual Sem sensor de umidade Funciona apenas em redes de 220 V R$ 2.378,00 Magazine Luiza Participe dos canais de ofertas do Achados do TB WhatsApp Telegram O LG Dual Inverter AI Voice é um ar-condicionado de 12.000 BTU/h que combina compressor de velocidade variável com ajustes automáticos de climatização. A inteligência artificial analisa os padrões de utilização para adaptar a temperatura e a velocidade do ventilador. O Wi-Fi integrado permite controlar o aparelho pelo aplicativo LG ThinQ, além de oferecer compatibilidade com comandos de voz. Outro recurso é o Controle de Energia 4 em 1 , que disponibiliza quatro níveis de ajuste para limitar o consu",
+      "lang": "pt",
+      "depts": [
+        "Gestão",
+        "Educação"
+      ]
+    },
+    {
+      "title": "Gigantes chinesas apostam no Brasil para crescer em robô aspirador",
+      "description": "Dreame diz ter vendido 40 mil produtos em 2026, e Roborock tem ticket médio de R$ 3 mil. Marcas preparam novidades, mas os modelos mais completos ainda custam caro. Gigantes chinesas apostam no Brasil para crescer em robô aspirador",
+      "url": "https://tecnoblog.net/noticias/gigantes-chinesas-apostam-no-brasil-para-crescer-em-robo-aspirador/",
+      "publishedAt": "Wed, 16 Dec 2026 20:48:59 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/05/dreame-x50-ultra-unboxing-1060x596.jpg",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": [
+        "Marketing",
+        "Comercial"
+      ]
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "publishedAt": "Wed, 16 Dec 2026 20:38:07 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": [
+        "Financeiro"
+      ]
+    },
     {
       "title": "O que significa smart no ar-condicionado? Veja os recursos que tornam o AC inteligente de verdade",
       "description": "Saiba quais recursos definem um ar-condicionado conectado de verdade e o que deixa o aparelho fora da categoria O que significa smart no ar-condicionado? Veja os recursos que tornam o AC inteligente de verdade",
@@ -133,79 +211,6 @@
       "content": null,
       "lang": "en",
       "depts": []
-    },
-    {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "description": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "publishedAt": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Depois do Nubank, BTG Pactual também libera acesso de agentes",
-      "description": "Integração permite consultar gastos e investimentos pelo ChatGPT, Claude e Grok, mas não autoriza pagamentos ou transferências. Depois do Nubank, BTG Pactual também libera acesso de agentes",
-      "url": "https://tecnoblog.net/noticias/depois-do-nubank-btg-pactual-tambem-libera-acesso-de-agentes-de-ia/",
-      "publishedAt": "Tue, 15 Dec 2026 13:34:10 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/03/cartao-btg-pactual-1060x596.jpg",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": [
-        "Financeiro"
-      ]
-    },
-    {
-      "title": "ChatGPT agora pode controlar o Mac por voz ou texto",
-      "description": "Novo recurso Skydive move o cursor, clica e digita a partir de comandos de voz ou texto. Ferramenta já está disponível no Brasil para assinantes Pro. ChatGPT agora pode controlar o Mac por voz ou texto",
-      "url": "https://tecnoblog.net/noticias/chatgpt-agora-pode-controlar-o-mac-por-voz-ou-texto/",
-      "publishedAt": "Tue, 15 Dec 2026 12:45:46 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/titlecard-1060x596.png",
-      "source": "Tecnoblog",
-      "content": "Skydive estreia no aplicativo do ChatGPT para Mac (imagem: divulgação/OpenAI) Resumo IA O ChatGPT Skydive opera aplicativos no Mac e permite que o usuário mude as instruções enquanto a tarefa está em andamento. Em um teste da OpenAI, o tempo médio para concluir tarefas caiu de cerca de 11 para 2 minutos. Já em uma atualização separada, o ChatGPT passou a reunir os recursos das abas Chat e Work na mesma conversa. Gerado com IA e revisado pela redação A OpenAI começou a liberar o Skydive, recurso que permite ao ChatGPT utilizar o Mac a partir de instruções faladas ou digitadas. A ferramenta usa o que aparece na tela para mover o cursor, clicar em botões e digitar nos aplicativos. O usuário pode acompanhar cada etapa e mudar as instruções enquanto a IA trabalha. A distribuição começou no aplicativo do ChatGPT para macOS . O Brasil está entre os mercados que recebem o recurso no plano Pro. No ChatGPT Business, o Skydive é liberado para quem tem licença Premium. A OpenAI também pretende levar o recurso ao Windows, mas ainda não tem data de lançamento. You speak. Skydive does. Introducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed. Rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK,… pic.twitter.com/ZPcwFNgi4P &mdash; OpenAI (@OpenAI) December 14, 2026 Como o Skydive controla o Mac? Para ativar o recurso, o usuário deve clicar no ícone ao lado do perfil, na parte inferior da barra lateral do ChatGPT. Na configuração inicial, o macOS pede permissões para a ferramenta visualizar a tela e interagir com os aplicativos. Quem prefere só digitar pode dispensar o acesso ao microfone. Durante a sessão, é possível alternar entre voz e texto e interromper a tarefa pelo botão de pausa. Ilustração mostra como o Skydive indica a tarefa em andamento e oferece um botãode pausa (imagem: divulgação/OpenAI) A IA também pode fazer anotações na tela e marcar onde o usuário deve clicar. Em um vídeo de divulgação, a OpenAI mostra o recurso em uma sequência que vai da modelagem e da pintura de um foguete à animação da decolagem. O controle direto dos aplicativos é um diferencial em relação ao ChatGPT Agent lançado em 2025, que executava as tarefas em uma máquina virtual. Para reduzir a demora entre uma ação e outra, o Skydive recebe uma transmissão contínua da tela. O sistema anterior enviava uma nova captura a cada etapa. Nos testes da OpenAI , o intervalo entre identificar um elemento na tela e clicar nele diminuiu. Em uma avaliação separada, a OSWorld 2.1, o tempo médio por tarefa caiu de cerca de 11 para 2 minutos, com precisão semelhante. No uso cotidiano, o desempenho ainda depende de quanto os aplicativos e sites demoram para responder. Skydive compartilha a cota com ChatGPT e Codex O Skydive consome a cota compartilhada do plano enquanto executa ações ou fica à escuta, mesmo que o usuário não fale. Se toda a cota semanal for usada no modo padrão do Skydive, a OpenAI estima 5 horas nos planos Pro 100 e Business Premium, 10 no Pro 200 e 25 no Pro 500. OpenAI apresenta o Skydive como ferramenta para acompanhar e orientar o trabalho da IA em tempo real (imagem: divulgação/OpenAI) A empresa afirma que não guarda imagens ou vídeos da tela nem o áudio do microfone capturado pelo Skydive. Se os sistemas de segurança sinalizarem um problema, a OpenAI pode guardar a transcrição dos pedidos, um resumo do que apareceu na tela e um registro das ações. O recurso também faz uma pausa para que o usuário revise certas ações, como o envio de uma mensagem ou a exclusão definitiva de um arquivo. Em paralelo, a OpenAI integrou à conversa principal as funções do ChatGPT Work, lançado em julho . Na mesma conversa, o usuário pode tirar uma dúvida, pedir uma apresentação, editar um arquivo na nuvem ou usar o navegador integrado. A mudança começa a chegar aos assinantes dos planos Plus, Pro e Business. O Codex segue em uma área própria do aplicativo para computador. ChatGPT agora pode controlar o Mac por voz ou texto",
-      "lang": "pt",
-      "depts": [
-        "Gestão",
-        "Educação"
-      ]
-    },
-    {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "description": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "publishedAt": "Tue, 15 Dec 2026 12:24:20 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "description": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
-      "description": "Novo agente de IA do Google reúne conversas e tarefas no mesmo chat. Integração permite que IA aja de forma autônoma em segundo plano. Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
-      "url": "https://tecnoblog.net/noticias/gemini-repete-chatgpt-e-integra-agente-de-ia-para-trabalhar-sozinho/",
-      "publishedAt": "Mon, 14 Dec 2026 19:58:40 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/06/capas-google-gemini-2026-5-1060x596.png",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": [
-        "Gestão"
-      ]
     },
     {
       "title": "8 prompts para conversar com voz no ChatGPT",
