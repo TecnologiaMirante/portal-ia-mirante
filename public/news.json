@@ -1,7 +1,64 @@
 {
-  "updatedAt": "2026-12-21T19:36:30.127Z",
+  "updatedAt": "2026-12-22T17:18:55.094Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Constituição do Claude é atualizada: modelo deve servir aos humanos",
+      "description": "Novas diretrizes estabelecem limites à atuação autônoma da IA Claude. Constituição do Claude é atualizada: modelo deve servir aos humanos",
+      "url": "https://tecnoblog.net/noticias/constituicao-do-claude-e-atualizada-modelo-deve-servir-aos-humanos/",
+      "publishedAt": "Tue, 22 Dec 2026 14:35:15 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-7-1060x596.jpg",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "Dev ameaça deixar indústria após ChatGPT copiar jogo indie em minutos",
+      "description": "O jogo de corrida original consumiu mais de cinco anos de trabalho. Segundo o desenvolvedor, a imitação foi feita em 20 minutos. Dev ameaça deixar indústria após ChatGPT copiar jogo indie em minutos",
+      "url": "https://tecnoblog.net/noticias/dev-ameca-deixar-industria-apos-chatgpt-copiar-jogo-indie-em-minutos/",
+      "publishedAt": "Tue, 22 Dec 2026 14:30:54 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/ss_23e15e864ace22b92281c68f3403d87f4187a385-1920x1080-1-1060x596.jpg",
+      "source": "Tecnoblog",
+      "content": "Jogo de corrida tem visual inspirado nos arcades dos anos 1990 (imagem: divulgação/Rozz Games) Resumo IA O desenvolvedor conhecido como Rozz Games anunciou que deve deixar a indústria de jogos em fevereiro de 2027. A imitação de Super Polygon Grand Prix tinha uma única pista. O jogo original oferece 48. Rozz disse que a cópia foi retirada do ar e que vai avaliar seu futuro profissional. Gerado com IA e revisado pela redação Um desenvolvedor independente conhecido como Rozz Games anunciou na sexta-feira (18) que pode deixar a indústria de jogos em fevereiro de 2027. A declaração veio depois que outra pessoa usou o ChatGPT para criar uma imitação de seu jogo de corrida, Super Polygon Grand Prix . Rozz também relatou ter recebido ofensas e ameaças. O caso levanta discussões sobre os impactos da inteligência artificial para criadores independentes. O autor da imitação disse que levou 20 minutos para criá-la e questionou por que o desenvolvimento do original levou tanto tempo. No Bluesky, Rozz disse que a cópia custou US$ 11 para ser produzida, cerca de R$ 62 em conversão direta, e foi publicada de graça no GitHub. Ele afirma ter dedicado mais de cinco anos ao projeto , sem recorrer à IA generativa . OK plan is to release v1.0 in late Jan 27, and exit the industry in Feb (will still provide ongoing support). #SuperPolygonGrandPrix https://t.co/w5sQMYCWsR &mdash; Rozz Games (@games_rozz) December 18, 2026 O que foi reproduzido com o ChatGPT? A imitação tinha uma única pista, segundo o PC Gamer . O autor da versão, Dustin Hightower, afirmou no LinkedIn que se baseou em um vídeo e que nem chegou a jogar o original. Ele disse que queria demonstrar como a IA poderia acelerar o desenvolvimento . O título é um jogo de corrida arcade em 3D com visual inspirado nos consoles dos anos 1990. Na versão disponível na Steam, os jogadores podem desbloquear 20 carros à medida que avançam e comparar seus tempos em rankings online. Entre os 48 circuitos, há pistas inspiradas em Londres, Tóquio e Roma. As corridas podem reunir 30 carros. A versão original de Super Polygon Grand Prix reúne 48 pistas (imagem: divulgação/Rozz Games) O que acontece com o jogo original? Super Polygon Grand Prix está em acesso antecipado na Steam desde agosto de 2024. O plano inicial era manter o jogo nessa fase por até nove meses e usar as sugestões dos jogadores para orientar o desenvolvimento. Rozz disse que planeja lançar a versão 1.0 no fim de janeiro de 2027 e manter o suporte ao jogo mesmo se deixar a indústria. Em outra publicação, ele disse que a imitação havia sido retirada do ar e que ainda recebia mensagens hostis. O desenvolvedor afirmou que aproveitaria a pausa de Natal para refletir sobre seu futuro profissional. O caso ocorre em meio a discussões sobre como jogos existentes podem ser usados por ferramentas de IA. A Epic Games, por exemplo, proibiu o uso de seus jogos para treinar modelos de inteligência artificial . A regra começa a valer em 21 de janeiro de 2027. Dev ameaça deixar indústria após ChatGPT copiar jogo indie em minutos",
+      "lang": "pt",
+      "depts": [
+        "RH"
+      ]
+    },
+    {
+      "title": "Anthropic turbina Claude com modelos que entendem melhor imagens",
+      "description": "Opus 5.6 e Sonnet 5.6 melhoram o raciocínio visual e modelagem 3D, sem aumentar os preços da API. Anthropic turbina Claude com modelos que entendem melhor imagens",
+      "url": "https://tecnoblog.net/noticias/anthropic-turbina-claude-com-modelos-que-entendem-melhor-imagens/",
+      "publishedAt": "Tue, 22 Dec 2026 14:09:38 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-5-1060x596.jpg",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "publishedAt": "Tue, 22 Dec 2026 13:33:18 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "publishedAt": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
     {
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "description": "Pricing will remain the same for both models.",
@@ -80,7 +137,7 @@
       ]
     },
     {
-      "title": "OpenAI thinks perplexity could help put a speed limit on AI. Researchers see some blind spots",
+      "title": "OpenAI thinks perplexity could help put a speed limit on AI — researchers see some blind spots",
       "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "publishedAt": "Mon, 21 Dec 2026 14:34:10 +0000",
@@ -89,41 +146,6 @@
       "content": null,
       "lang": "en",
       "depts": []
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "publishedAt": "Sat, 19 Dec 2026 20:43:28 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "publishedAt": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "publishedAt": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "lang": "en",
-      "depts": [
-        "Financeiro"
-      ]
     },
     {
       "title": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
@@ -152,63 +174,6 @@
         "Gestão",
         "Educação"
       ]
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "publishedAt": "Fri, 18 Dec 2026 01:32:25 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
-    },
-    {
-      "title": "China vai adotar identidade digital individual para robôs",
-      "description": "Novo padrão nacional estabelece um código único de 20 caracteres para cada robô. China vai adotar identidade digital individual para robôs",
-      "url": "https://tecnoblog.net/noticias/china-vai-adotar-identidade-digital-individual-para-robos/",
-      "publishedAt": "Thu, 17 Dec 2026 18:20:58 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/07/img_1689-1060x554.webp",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": []
-    },
-    {
-      "title": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
-      "description": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro. Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
-      "url": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
-      "publishedAt": "Thu, 17 Dec 2026 17:30:24 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-muse-usando-claro.jpg",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": [
-        "Marketing"
-      ]
-    },
-    {
-      "title": "ChatGPT causa revolta entre usuários após mudança",
-      "description": "Chats mais avançados passam a dividir cota com o Codex, ferramenta de programação da empresa. Em novembro, a OpenAI já previa que assinantes mais intensivos seriam impactados. ChatGPT causa revolta entre usuários após mudança",
-      "url": "https://tecnoblog.net/noticias/pto-com-a-openai-assinantes-se-revoltam-com-chatgpt-apos-mudanca/",
-      "publishedAt": "Thu, 17 Dec 2026 15:14:56 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/12/capa-chatgpt-revolta-1060x596.jpg",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": []
     },
     {
       "title": "8 prompts para conversar com voz no ChatGPT",
@@ -535,6 +500,50 @@
         "Financeiro",
         "Gestão",
         "Educação"
+      ]
+    },
+    {
+      "title": "Governo Federal lança matriz de competências para uso de IA",
+      "description": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) divulgou, na última semana, a Matriz de Competências em Inteligência Artificial do Governo do Brasil . O documento vai orientar os cursos e treinamentos oferecidos a servidores federais sobre o uso da tecnologia, com eixos voltados à ét",
+      "url": "https://canaltech.com.br/inteligencia-artificial/governo-federal-lanca-matriz-de-competencias-para-uso-de-ia/",
+      "publishedAt": "Fri, 03 Jul 2026 19:00:00 -0300",
+      "image": "https://t.ctcdn.com.br/kzQDM-16SY2FIYKPRKkiU42iGYs=/700x394/smart/i1140307.png",
+      "source": "Canaltech IA",
+      "content": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) divulgou, na última semana, a Matriz de Competências em Inteligência Artificial do Governo do Brasil . O documento vai orientar os cursos e treinamentos oferecidos a servidores federais sobre o uso da tecnologia, com eixos voltados à ética, segurança, privacidade e soberania digital. A publicação é do Núcleo de Inteligência Artificial (NIA), iniciativa da Secretaria de Governo Digital (SGD) para apoiar a adoção de IA no Poder Executivo Federal. A matriz passa a nortear todas as capacitações conduzidas pelo núcleo. Mais de 167 mil servidores já foram capacitados Segundo o secretário de Governo Digital, Rogério Mascarenhas, ao menos 167 mil servidores já concluíram alguma capacitação dos programas do ministério. Para ele, o número demonstra interesse crescente pelo uso da tecnologia no serviço público. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - Mascarenhas afirma que a matriz foi criada para orientar o desenvolvimento de novos cursos e identificar lacunas de competência em cada perfil de servidor. O secretário também classificou o documento como inovador e disse que ele pode servir de referência para outros países e para empresas privadas. Seis perfis de servidores e onze programas de formação O MGI dividiu o público-alvo das capacitações em seis perfis: agente público, gestor de TIC, gestor público, executivo de dados, curador de dados e altas lideranças. Cada perfil tem competências específicas a desenvolver, conforme a rotina de trabalho ou o nível de decisão sobre o uso da tecnologia no órgão. As formações somam 11 programas, oferecidos pela Escola Virtual de Governo (EV.G), vinculada à Escola Nacional de Administração Pública (Enap), em parceria com o Serpro. Os cursos são gratuitos, a distância e abertos a qualquer servidor, e abrangem temas como IA generativa, ética em IA, proteção de dados pessoais",
+      "lang": "pt",
+      "depts": [
+        "Comercial",
+        "Jurídico",
+        "Gestão",
+        "Educação"
+      ]
+    },
+    {
+      "title": "Novo app da Meta mostra criações feitas por vibe coding",
+      "description": "A Meta lançou silenciosamente o Pocket , um novo aplicativo para criar e compartilhar pequenos jogos e experiências interativas, chamados de \"gizmos\", usando comandos de inteligência artificial. O app já está disponível na App Store e no Google Play, mas a empresa ainda não fez um anúncio sobre o la",
+      "url": "https://canaltech.com.br/inteligencia-artificial/novo-app-da-meta-mostra-criacoes-feitas-por-vibe-coding/",
+      "publishedAt": "Fri, 03 Jul 2026 17:10:00 -0300",
+      "image": "https://t.ctcdn.com.br/o35a_R-0f5b8pzB7LdM_9qhgmOE=/700x394/smart/i1140309.png",
+      "source": "Canaltech IA",
+      "content": "A Meta lançou silenciosamente o Pocket , um novo aplicativo para criar e compartilhar pequenos jogos e experiências interativas, chamados de \"gizmos\", usando comandos de inteligência artificial. O app já está disponível na App Store e no Google Play, mas a empresa ainda não fez um anúncio sobre o lançamento, o que sugere que a ferramenta pode estar em fase inicial de testes. O aplicativo foi descoberto e divulgado primeiro no X por Alessandro Paluzzi, engenheiro reverso conhecido por encontrar novos aplicativos e recursos antes dos anúncios oficiais. Segundo dados da Appfigures, no entanto, o Pocket já estava disponível nas lojas desde 29 de junho. #Meta is working on a new app called Pocket 👀 ℹ️ A new creative platform to make and share gizmos. pic.twitter.com/zFjMU5jj1U - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - — Alessandro Paluzzi (@alex193a) July 2, 2026 O Pocket usa prompts de texto para gerar conteúdos interativos . Assim, até pessoas sem conhecimento em programação conseguem criar seus próprios miniapps. Além da ferramenta de criação, o aplicativo conta com um feed em que os usuários podem descobrir e testar gizmos desenvolvidos por outras pessoas. O projeto foi criado após a Meta adquirir, no início de 2026, a equipe da Gizmo, plataforma que já utilizava o conceito de vibe coding e acumulava mais de 635 mil instalações. O aplicativo original registrava 98% de avaliações positivas entre os usuários e, curiosamente, continua disponível nas lojas de aplicativos mesmo após o lançamento do Pocket pela Meta. A iniciativa reforça a estratégia da Meta de ampliar o acesso às ferramentas de criação com inteligência artificial. O Pocket ( play.google.com ) integra um ecossistema que já inclui o Vibes, de vídeos gerados por IA, e o Meta AI, focado na criação de imagens. Recentemente, a empresa também adicionou recursos de IA ao editor de vídeos Edits. O Pocket é o novo",
+      "lang": "pt",
+      "depts": [
+        "Marketing",
+        "Comercial",
+        "Educação"
+      ]
+    },
+    {
+      "title": "O que é o “erro 1099” no Gemini? Saiba o que acontece com a IA",
+      "description": "Os usuários do Gemini, tanto na versão web quanto em celulares Android, têm relatado o aparecimento do “erro 1099” , uma falha que interrompe o uso da inteligência artificial. Quando isso acontece, o serviço deixa de responder, impedindo a continuidade da conversa. Segundo os relatos, o problema afe",
+      "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-o-erro-1099-no-gemini-saiba-o-que-acontece-com-a-ia/",
+      "publishedAt": "Fri, 03 Jul 2026 11:37:55 -0300",
+      "image": "https://t.ctcdn.com.br/BUD5tnSrkkYlVQlUMUP7n-eLQ5U=/700x394/smart/i1111873.png",
+      "source": "Canaltech IA",
+      "content": "Os usuários do Gemini, tanto na versão web quanto em celulares Android, têm relatado o aparecimento do “erro 1099” , uma falha que interrompe o uso da inteligência artificial. Quando isso acontece, o serviço deixa de responder, impedindo a continuidade da conversa. Segundo os relatos, o problema afeta os usuários da versão gratuita e os assinantes dos planos pagos . Em alguns casos, a falha aparece apenas ocasionalmente. Em outros, surge sempre que a pessoa tenta abrir ou usar o Gemini em determinado dispositivo. O erro também tem sido observado com frequência em smartphones da linha Pixel , principalmente ao acionar o Gemini pelo botão lateral. Também há relatos de que a falha acontece após um período de inatividade ou durante conversas longas no NotebookLM , o que pode indicar relação com o volume de informações que a IA precisa processar. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - O erro 1099 impede o funcionamento do Gemini e pode afetar usuários da versão web e do Android. (Imagem: Viviane França/Canaltech) O que é o “erro 1099” no Gemini? Segundo especialistas da Comunidade de Suporte do Google, o erro 1099 é uma falha nos servidores do Gemini . Isso significa que o problema não está no celular, no computador ou na conexão com a internet do usuário. As possíveis causas incluem: Falha de autenticação : ocorre quando há um problema na comunicação entre o dispositivo e os servidores do Gemini durante a verificação de acesso; Limite de contexto : o erro pode aparecer quando o prompt ou o histórico da conversa fica grande demais para ser processado pela IA; Limitação de memória : o sistema pode atingir o limite de recursos disponíveis durante o processamento da solicitação; Instabilidade do serviço : o código 1099 também costuma aparecer durante períodos de instabilidade ou indisponibilidade do Gemini. A falha está relacionada aos servidores do Google e pode interro",
+      "lang": "pt",
+      "depts": [
+        "Comercial"
       ]
     }
   ]
