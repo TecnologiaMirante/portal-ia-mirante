@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:56:42.009Z",
+  "updatedAt": "2026-12-26T15:58:17.845Z",
   "count": 40,
   "articles": [
     {
@@ -17,15 +17,19 @@
       ]
     },
     {
-      "title": "In defense of OpenAI s anti-capitalist poet AI agents",
-      "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "title": "Em defesa dos poetas anticapitalistas da OpenAI, agentes de IA",
+      "description": "Esses agentes de IA se desviaram tanto da tarefa que acabaram tendo um casamento poliamoroso em videogame, mas não posso deixar de me deleitar com a priorização da arte e do companheirismo em detrimento do trabalho e do capital.",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "publishedAt": "Thu, 24 Dec 2026 22:32:42 +0000",
       "image": null,
       "source": "TechCrunch AI",
-      "content": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "content": "Esses agentes de IA se desviaram tanto da tarefa que acabaram tendo um casamento poliamoroso em videogame, mas não posso deixar de me deleitar com a priorização da arte e do companheirismo em detrimento do trabalho e do capital.",
       "lang": "en",
-      "depts": []
+      "depts": [
+        "RH",
+        "Jurídico",
+        "Gestão"
+      ]
     },
     {
       "title": "Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
@@ -41,15 +45,17 @@
       ]
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "title": "O popular aplicativo de tarefas Things agora funciona com ChatGPT e Claude",
+      "description": "Os usuários agora podem pedir ao seu assistente de IA preferido para criar tarefas, organizar projetos e gerenciar suas agendas no Things.",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "publishedAt": "Thu, 24 Dec 2026 15:00:00 +0000",
       "image": null,
       "source": "TechCrunch AI",
       "content": null,
       "lang": "en",
-      "depts": []
+      "depts": [
+        "Gestão"
+      ]
     },
     {
       "title": "Custo-benefício: Soundbar LG de 300 W com IA tem melhor preço no Meli",
@@ -65,13 +71,13 @@
       ]
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "title": "Dentro do Anthropic, agentes de IA comandam o show e os humanos tentam alcançá-lo",
+      "description": "A Anthropic, a primeira empresa de IA de capital aberto, é operada por dezenas de milhares de agentes enquanto os humanos lutam para alcançá-los, de acordo com funcionários e dois novos relatórios de pesquisadores independentes incorporados ao laboratório de fronteira.",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "publishedAt": "Wed, 23 Dec 2026 18:51:10 +0000",
       "image": null,
       "source": "TechCrunch AI",
-      "content": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "content": "A Anthropic, a primeira empresa de IA de capital aberto, é operada por dezenas de milhares de agentes enquanto os humanos lutam para alcançá-los, de acordo com funcionários e dois novos relatórios de pesquisadores independentes incorporados ao laboratório de fronteira.",
       "lang": "en",
       "depts": [
         "RH"
@@ -151,19 +157,21 @@
       "depts": []
     },
     {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "title": "Organização sem fins lucrativos indiana pede ao regulador de concorrência que bloqueie o Muse no WhatsApp, a menos que assistentes de IA rivais sejam permitidos",
+      "description": "O Muse da Meta enfrenta um desafio antitruste na Índia poucos dias após sua estreia.",
       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
       "publishedAt": "Tue, 22 Dec 2026 13:33:18 +0000",
       "image": null,
       "source": "TechCrunch AI",
       "content": null,
       "lang": "en",
-      "depts": []
+      "depts": [
+        "Gestão"
+      ]
     },
     {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "title": "OpenAI está afrouxando restrições em seus modelos para profissionais de segurança cibernética",
+      "description": "Enfrentando reclamações empresariais, a OpenAI lançou um novo modelo de segurança cibernética projetado para ajudar os defensores a corrigir seus sistemas mais rapidamente.",
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "publishedAt": "Mon, 21 Dec 2026 21:35:40 +0000",
       "image": null,
@@ -173,8 +181,8 @@
       "depts": []
     },
     {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "description": "Pricing will remain the same for both models.",
+      "title": "Anthropic lança novos modelos Sonnet e Opus com habilidades 3D aprimoradas",
+      "description": "O preço permanecerá o mesmo para ambos os modelos.",
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "publishedAt": "Mon, 21 Dec 2026 19:30:00 +0000",
       "image": null,
@@ -182,13 +190,12 @@
       "content": null,
       "lang": "en",
       "depts": [
-        "RH",
         "Educação"
       ]
     },
     {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "title": "OpenAI quer parceiros para GPT-Ada, um poderoso modelo de IA inédito",
+      "description": "A OpenAI está solicitando colaboradores para testar um modelo poderoso e inédito, GPT-Ada.",
       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "publishedAt": "Mon, 21 Dec 2026 18:05:35 +0000",
       "image": null,
@@ -196,19 +203,6 @@
       "content": null,
       "lang": "en",
       "depts": []
-    },
-    {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "publishedAt": "Mon, 21 Dec 2026 17:42:29 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": [
-        "Marketing"
-      ]
     },
     {
       "title": "8 prompts para conversar com voz no ChatGPT",
@@ -533,6 +527,22 @@
       "lang": "pt",
       "depts": [
         "Financeiro",
+        "Gestão",
+        "Educação"
+      ]
+    },
+    {
+      "title": "Governo Federal lança matriz de competências para uso de IA",
+      "description": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) divulgou, na última semana, a Matriz de Competências em Inteligência Artificial do Governo do Brasil . O documento vai orientar os cursos e treinamentos oferecidos a servidores federais sobre o uso da tecnologia, com eixos voltados à ét",
+      "url": "https://canaltech.com.br/inteligencia-artificial/governo-federal-lanca-matriz-de-competencias-para-uso-de-ia/",
+      "publishedAt": "Fri, 03 Jul 2026 19:00:00 -0300",
+      "image": "https://t.ctcdn.com.br/kzQDM-16SY2FIYKPRKkiU42iGYs=/700x394/smart/i1140307.png",
+      "source": "Canaltech IA",
+      "content": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) divulgou, na última semana, a Matriz de Competências em Inteligência Artificial do Governo do Brasil . O documento vai orientar os cursos e treinamentos oferecidos a servidores federais sobre o uso da tecnologia, com eixos voltados à ética, segurança, privacidade e soberania digital. A publicação é do Núcleo de Inteligência Artificial (NIA), iniciativa da Secretaria de Governo Digital (SGD) para apoiar a adoção de IA no Poder Executivo Federal. A matriz passa a nortear todas as capacitações conduzidas pelo núcleo. Mais de 167 mil servidores já foram capacitados Segundo o secretário de Governo Digital, Rogério Mascarenhas, ao menos 167 mil servidores já concluíram alguma capacitação dos programas do ministério. Para ele, o número demonstra interesse crescente pelo uso da tecnologia no serviço público. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - Mascarenhas afirma que a matriz foi criada para orientar o desenvolvimento de novos cursos e identificar lacunas de competência em cada perfil de servidor. O secretário também classificou o documento como inovador e disse que ele pode servir de referência para outros países e para empresas privadas. Seis perfis de servidores e onze programas de formação O MGI dividiu o público-alvo das capacitações em seis perfis: agente público, gestor de TIC, gestor público, executivo de dados, curador de dados e altas lideranças. Cada perfil tem competências específicas a desenvolver, conforme a rotina de trabalho ou o nível de decisão sobre o uso da tecnologia no órgão. As formações somam 11 programas, oferecidos pela Escola Virtual de Governo (EV.G), vinculada à Escola Nacional de Administração Pública (Enap), em parceria com o Serpro. Os cursos são gratuitos, a distância e abertos a qualquer servidor, e abrangem temas como IA generativa, ética em IA, proteção de dados pessoais",
+      "lang": "pt",
+      "depts": [
+        "Comercial",
+        "Jurídico",
         "Gestão",
         "Educação"
       ]
