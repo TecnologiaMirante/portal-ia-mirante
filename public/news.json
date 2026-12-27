@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-26T15:58:17.845Z",
+  "updatedAt": "2026-12-27T16:43:46.724Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Estudo descobre que chatbots de IA abandonam conselhos médicos seguros quando os usuários recuam",
+      "description": "Embora os chatbots de IA possam oferecer conselhos médicos sólidos quando solicitados pela primeira vez, muitas vezes abandonam esse conselho face à resistência do utilizador, de acordo com um novo estudo.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "publishedAt": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": "Embora os chatbots de IA possam oferecer conselhos médicos sólidos quando solicitados pela primeira vez, muitas vezes abandonam esse conselho face à resistência do utilizador, de acordo com um novo estudo.",
+      "lang": "en",
+      "depts": [
+        "Financeiro",
+        "Saúde",
+        "Educação"
+      ]
+    },
     {
       "title": "Países Baixos proíbem venda de óculos inteligentes da Meta",
       "description": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA. Países Baixos proíbem venda de óculos inteligentes da Meta",
@@ -192,17 +207,6 @@
       "depts": [
         "Educação"
       ]
-    },
-    {
-      "title": "OpenAI quer parceiros para GPT-Ada, um poderoso modelo de IA inédito",
-      "description": "A OpenAI está solicitando colaboradores para testar um modelo poderoso e inédito, GPT-Ada.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "publishedAt": "Mon, 21 Dec 2026 18:05:35 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": null,
-      "lang": "en",
-      "depts": []
     },
     {
       "title": "8 prompts para conversar com voz no ChatGPT",
