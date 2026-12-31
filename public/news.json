@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-30T20:46:02.495Z",
+  "updatedAt": "2026-12-31T17:36:15.362Z",
   "count": 40,
   "articles": [
+    {
+      "title": "Grok teria sido treinado indevidamente com IA da Anthropic",
+      "description": "Empresa de Elon Musk teria contornado bloqueios da Anthropic por mais de um ano. Grok teria sido treinado indevidamente com IA da Anthropic",
+      "url": "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/",
+      "publishedAt": "Thu, 31 Dec 2026 05:58:59 +0000",
+      "image": "https://files.tecnoblog.net/wp-content/uploads/2025/02/Capa-Grok-Musk-1060x596.png",
+      "source": "Tecnoblog",
+      "content": null,
+      "lang": "pt",
+      "depts": []
+    },
     {
       "title": "Histórico: Smart TV LG QNED com Mini LED 85” atinge 47% OFF",
       "description": "Televisão LG QNED70 de 85 polegadas com iluminação MiniLED e inteligência artificial atinge o menor preço histórico em promoção no Mercado Livre Histórico: Smart TV LG QNED com Mini LED 85” atinge 47% OFF",
@@ -156,19 +167,6 @@
       "depts": []
     },
     {
-      "title": "Claude fazia varreduras secretas no PC dos usuários",
-      "description": "Módulo oculto coletava dados de hardware e segurança sem aviso. Anthropic diz que recurso servia para combater a revenda de acesso à IA. Claude fazia varreduras secretas no PC dos usuários",
-      "url": "https://tecnoblog.net/noticias/claude-fazia-varreduras-secretas-no-pc-dos-usuarios/",
-      "publishedAt": "Mon, 28 Dec 2026 14:35:27 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2026/07/capas_anthropic-claude-6-1060x596.jpg",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": [
-        "Educação"
-      ]
-    },
-    {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -190,20 +188,6 @@
       "lang": "en",
       "depts": [
         "Saúde"
-      ]
-    },
-    {
-      "title": "Países Baixos proíbem venda de óculos inteligentes da Meta",
-      "description": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA. Países Baixos proíbem venda de óculos inteligentes da Meta",
-      "url": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
-      "publishedAt": "Fri, 25 Dec 2026 13:09:00 +0000",
-      "image": "https://files.tecnoblog.net/wp-content/uploads/2025/10/meta-oakley-hstn-3-edited-1060x596.jpeg",
-      "source": "Tecnoblog",
-      "content": null,
-      "lang": "pt",
-      "depts": [
-        "Jurídico",
-        "Gestão"
       ]
     },
     {
@@ -523,6 +507,21 @@
       "lang": "pt",
       "depts": [
         "Gestão"
+      ]
+    },
+    {
+      "title": "Use o ChatGPT para descobrir talentos ocultos e transformar a sua carreira",
+      "description": "O ChatGPT pode ajudar na autoanálise e na descoberta de talentos ocultos por meio de uma conversa guiada. Nesse processo, o usuário responde perguntas sobre carreira e vida pessoal, e a IA identifica padrões de comportamento, transformando essas informações em pontos fortes e sugestões para a vida p",
+      "url": "https://canaltech.com.br/inteligencia-artificial/use-o-chatgpt-para-descobrir-talentos-ocultos-e-transformar-a-sua-carreira/",
+      "publishedAt": "Sat, 04 Jul 2026 18:05:00 -0300",
+      "image": "https://t.ctcdn.com.br/ZYG6Fut2RaMaLKaCUk5JQX-psxM=/700x394/smart/i1119851.png",
+      "source": "Canaltech IA",
+      "content": "O ChatGPT pode ajudar na autoanálise e na descoberta de talentos ocultos por meio de uma conversa guiada. Nesse processo, o usuário responde perguntas sobre carreira e vida pessoal, e a IA identifica padrões de comportamento, transformando essas informações em pontos fortes e sugestões para a vida profissional. Como usar o ChatGPT para revisar currículo, LinkedIn e carta de apresentação 6 prompts do ChatGPT para criar apresentações no trabalho e faculdade Para isso, é importante responder as perguntas da IA com sinceridade e com o máximo de detalhes possível, pois, assim, será mais fácil identificar padrões, pontos fortes e habilidades que podem estar sendo subestimadas. Como usar o ChatGPT para descobrir talentos ocultos? Nesse processo, o ChatGPT não entrega respostas prontas. Ele funciona como um guia de reflexão . Uma única pergunta feita pela IA já é suficiente para iniciar uma sequência de outras questões mais profundas sobre sua trajetória, seus hábitos de trabalho e os padrões que se repetem na sua forma de agir. - Entre no Canal do WhatsApp do Canaltech e fique por dentro das últimas notícias sobre tecnologia, lançamentos, dicas e tutoriais incríveis. - A partir disso, a IA conduz uma espécie de entrevista guiada . Ela começa a explorar experiências, decisões e momentos marcantes, ajudando a organizar informações que normalmente ficam espalhadas na memória. Um exemplo de prompt para esse tipo de análise é: “Aja como um coach de pontos fortes e psicólogo comportamental. Faça 15 perguntas sobre minha carreira, hobbies, relacionamentos, desafios, conquistas e momentos em que me senti mais energizado(a). Depois que eu responder a todas, identifique 10 pontos fortes que posso estar subestimando. Para cada ponto forte, explique com base nas minhas respostas, mostre como ele aparece no meu dia a dia e indique formas práticas de aplicar isso na minha carreira e vida pessoal.” O ChatGPT pode ser usado como ferramenta de autoanálise para identificar talentos ocultos.",
+      "lang": "pt",
+      "depts": [
+        "RH",
+        "Gestão",
+        "Educação"
       ]
     }
   ]
