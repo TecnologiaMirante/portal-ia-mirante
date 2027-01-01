@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-31T17:36:15.362Z",
+  "updatedAt": "2027-01-01T17:49:17.067Z",
   "count": 40,
   "articles": [
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn t make it",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publishedAt": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "image": null,
+      "source": "TechCrunch AI",
+      "content": null,
+      "lang": "en",
+      "depts": []
+    },
     {
       "title": "Grok teria sido treinado indevidamente com IA da Anthropic",
       "description": "Empresa de Elon Musk teria contornado bloqueios da Anthropic por mais de um ano. Grok teria sido treinado indevidamente com IA da Anthropic",
@@ -211,19 +222,6 @@
       "content": null,
       "lang": "en",
       "depts": []
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "publishedAt": "Wed, 23 Dec 2026 18:51:10 +0000",
-      "image": null,
-      "source": "TechCrunch AI",
-      "content": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "lang": "en",
-      "depts": [
-        "RH"
-      ]
     },
     {
       "title": "8 prompts para conversar com voz no ChatGPT",
